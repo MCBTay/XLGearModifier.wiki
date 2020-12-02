@@ -2,4 +2,10 @@
 
 **NOTE:** Use of `XLGearModifierMetadata` is **required** to put your assets into `XL Gear Modifier`.
 
-* `XLGearModifierMetadata.cs`
+#### `XLGearModifierMetadata.cs`
+* `Display Name` - If defined, this is the name the mod will use to display the mesh in the menus.  Else it will use the name off of the prefab.
+* `Sprite` - A dropdown to select which sprite you'd like to use next to this mesh in the menu.
+* `Category` - A dropdown to select which category you'd like your mesh to appear in.
+* `BaseOnDefaultGear` - A checkbox that allows you to leverage existing official/custom textures for base meshes.  (Backwards hat, non-clipping Tiago Pants, etc).
+* `IsLayerable` - NOT YET IMPLEMENTED
+* `BodyAlphaMask` - NOT YET IMPLEMENTED
