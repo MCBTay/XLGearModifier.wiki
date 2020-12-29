@@ -4,3 +4,4 @@
 4. Click File > Export > FBX and set your preferences. Save the preferences so you can easily swap to that loadout when exporting.
 5. Import FBX to Unity!
 
+![](https://imgur.com/V8LRRvi)
