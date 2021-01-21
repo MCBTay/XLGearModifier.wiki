@@ -8,6 +8,6 @@ Here's the walkthrough guide on getting assets from Blender > Unity > Skater XL.
 * Collection - Female Assets - F Hats, F Hair, F Tops, F Bottoms, F Feet, F Misc, F Game Body
 * Skeleton - Armature1
 
-
-<a href="https://media.discordapp.net/attachments/801933735309606953/801933845234581524/Screenshot_4.png"  target="popup">
+<a href="https://media.discordapp.net/attachments/801933735309606953/801933845234581524/Screenshot_4.png">
 <img src="https://media.discordapp.net/attachments/801933735309606953/801933845234581524/Screenshot_4.png" width=300></a>
+
