@@ -1,4 +1,4 @@
-## GUIDE - Making Assets for XLGM
+## GUIDE - Making Basic Assets for XLGM
 Here's the walkthrough guide on getting assets from Blender > Unity > Skater XL.
 
 1. <a href="#blender">Blender Steps</a>
