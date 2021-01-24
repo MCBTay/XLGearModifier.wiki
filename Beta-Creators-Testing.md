@@ -1,58 +1,58 @@
 ### Assets to include with beta release
 
 Hats:
-- [ ] Backwards Dad Hat
-- [ ] Backwards Dad Hat (For Zach Hair)
-- [ ] Backwards Dad Hat (For Hair)
-- [ ] Backwards Snapback
-- [ ] Backwards Snapback 2
-- [ ] JBoogie Nike SB Snapback
-- [ ] JBoogie Vans Ropehat
-- [ ] Skimask 1
-- [ ] Skimask 2
+- [x] Backwards Dad Hat
+- [x] Backwards Dad Hat (For Zach Hair)
+- [x] Backwards Dad Hat (For Hair)
+- [x] Backwards Snapback
+- [x] Backwards Snapback 2
+- [x] JBoogie Nike SB Snapback
+- [x] JBoogie Vans Ropehat
+- [x] Skimask 1
+- [x] Skimask 2
 
 Hair:
-- [ ] Zach Hair (For Backwards Dad Hat)
-- [ ] Counterpart Hair (For Forwards Hats)
-- [ ] Any (or all) Dawg Hairs
+- [x] Zach Hair (For Backwards Dad Hat)
+- [x] Counterpart Hair (For Forwards Hats)
+- [x] Any (or all) Dawg Hairs
 
 Tops:
-- [ ] Button Up (Open Top Button)
-- [ ] Button Up (Open Full)
-- [ ] Shirt (for Button Up [Open Full])
-- [ ] Shirt Longer Sleeves
-- [ ] Longsleeve Undershirt
-- [ ] Tank Top
-- [ ] Hoodie (Hood Up)
-- [ ] Hoodie (Hood Down)
-- [ ] Hoodie Unzipped (Jacket)
-- [ ] Hoodie Unzipped Hood Up (Jacket)
-- [ ] Hoodie Unzipped (Shirt)
+- [x] Button Up (Open Top Button)
+- [x] Button Up (Open Full)
+- [x] Shirt (for Button Up [Open Full])
+- [x] Shirt Longer Sleeves
+- [x] Longsleeve Undershirt
+- [x] Tank Top
+- [x] Hoodie (Hood Up)
+- [x] Hoodie (Hood Down)
+- [x] Hoodie Unzipped (Jacket)
+- [x] Hoodie Unzipped Hood Up (Jacket)
+- [x] Hoodie Unzipped (Shirt)
 
 Bottoms:
-- [ ] Cargo Shorts
-- [ ] Pants Fixed Waist 2
-- [ ] Pants Cropped
-- [ ] Pants Cropped Cuffed
-- [ ] Straight Leg Cuffed
-- [ ] Male Skinny Jeans
-- [ ] Evan Smith Pants Fixed
-- [ ] Tom Asta Pants Fix
-- [ ] Tiago Pants Fix
+- [x] Cargo Shorts
+- [x] Pants Fixed Waist 2
+- [x] Pants Cropped
+- [x] Pants Cropped Cuffed
+- [x] Straight Leg Cuffed
+- [x] Male Skinny Jeans
+- [x] Evan Smith Pants Fixed
+- [x] Tom Asta Pants Fix
+- [x] Tiago Pants Fix
 
 Feet:
-- [ ] Mid Socks
-- [ ] Nike - Air Jordan Dunk Retro
-- [ ] Nike - Blazer Mids
-- [ ] Adidas - Busenitz
-- [ ] Adidas - Superstar
-- [ ] Adidas - Tyshawn
-- [ ] Converse All-Star Low 2
-- [ ] SXL Alpha Shoes
-- [ ] Vans - Authentics
+- [x] Mid Socks
+- [x] Nike - Air Jordan Dunk Retro
+- [x] Nike - Blazer Mids
+- [x] Adidas - Busenitz
+- [x] Adidas - Superstar
+- [x] Adidas - Tyshawn
+- [x] Converse All-Star Low 2
+- [x] SXL Alpha Shoes
+- [x] Vans - Authentics
 
 Misc:
-- [ ] All Misc
+- [x] All Misc
 
 Facial Hair:
-- All Facial Hair
+- [x] All Facial Hair
