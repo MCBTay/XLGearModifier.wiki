@@ -1,3 +1,6 @@
+
+[![](https://media.discordapp.net/attachments/852588650994073625/852589155648274432/Screenshot_3.png)](https://youtu.be/V5k8Bxq7gEE)
+
 https://youtu.be/V5k8Bxq7gEE
 
 1. Add your texture image to photoshop
