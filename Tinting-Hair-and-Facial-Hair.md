@@ -1,3 +1,5 @@
+https://youtu.be/V5k8Bxq7gEE
+
 1. Add your texture image to photoshop
 1. Add a Saturation/Hue Layer
    1. Enable "Colorize" checkbox
