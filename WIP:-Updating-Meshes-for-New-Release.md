@@ -8,7 +8,7 @@ There are a few reasons for this:
   * A lot of the code that we were trying to replicate and mimic to make gear work, is now 100% available in the Unity Editor.  This makes a lot of things on the mod's code side much less complex, and reducing complexity helps with stability.
   * It gives the content creator a little bit more control when it comes to materials and such.
 
-## **Okay, that's cool -- how do update my meshes?**
+## **Okay, that's cool -- how do I update my meshes?**
 Well hopefully you still kept your unity projects around from when you originally created them.
 
 * Open an existing unity project.
