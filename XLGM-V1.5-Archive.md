@@ -277,7 +277,7 @@ Gradient color in-between will move the mesh slightly <br>
 <a href="https://media.discordapp.net/attachments/801933735309606953/801968005919408149/Screenshot_1.png"  target="_blank">
 <img src="https://media.discordapp.net/attachments/801933735309606953/801968005919408149/Screenshot_1.png" width=300></a>
 
-## 3. Editing Skeletal Meshes, Export Settings
+## 4. Skeletal Meshes, Export Settings
 1. Make sure your mesh is rigged and matched to an armature that starts with the first bone as `Skater_Root`
 2. Make sure the item is weighted. Otherwise, the item will float away.
 3. Click the Mesh and `Ctrl + Click` the main armature from the list
@@ -287,7 +287,7 @@ Gradient color in-between will move the mesh slightly <br>
 
 ![](https://i.imgur.com/V8LRRvi.png)
 
-## 4. Tinting Hair and Facial Hair
+## 5. Tinting Hair and Facial Hair
 
 [![](https://media.discordapp.net/attachments/852588650994073625/852589155648274432/Screenshot_3.png)](https://youtu.be/V5k8Bxq7gEE)
 
@@ -307,7 +307,7 @@ https://youtu.be/V5k8Bxq7gEE
 1. Export as PNG
 1. Enjoy.
 
-## 5. Workflows
+## 6. Workflows
 Category, Default Gear
 
 This gear workflow is intended to be used for meshes that use the same UV Map as one that already exists in the game. The mesh should pull all default and custom textures that fit that meshes prefix.
@@ -318,7 +318,7 @@ Example; MHatSnapback - turning the snap back hat mesh backwards. Same UV, there
 Category, "Wildcard" Gear
 TBD
 
-## 6. XLGearModifier.Unity.dll
+## 7. XLGearModifier.Unity.dll
 `XLGearModifier.Unity.dll` is an assembly that contains scripts for asset creators to get the most out of creating assets for `XL Gear Modifier`.  These script names are all prefixed with `XLGM` such that they're easier to find in the Unity Editor.  This assembly is loaded by `XL Gear Modifier` at runtime, so no need to worry about delivering this script with your assets. 
 
 **NOTE:** Use of at least one of these scripts is **required** to put your assets into `XL Gear Modifier`.
