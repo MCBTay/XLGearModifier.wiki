@@ -1,5 +1,5 @@
 Archival of XLGM v1.5 Documentation
-## Beta Creator Testing
+## 1. Beta Creator Testing
 ### Assets to include with beta release
 
 Hats:
@@ -59,7 +59,7 @@ Misc:
 Facial Hair:
 - [x] All Facial Hair
 
-## Custom Textures for Pro Gear
+## 2. Custom Textures for Pro Gear
 Custom texturing pro gear is available through the gear menu, much like custom texturing the standard meshes.
 
 Here's a list of file prefixes that can be used to apply textures to pro gear:
@@ -71,7 +71,7 @@ Here's a list of file prefixes that can be used to apply textures to pro gear:
 | `ESShoes_` | `TAPants_`  | `BWShoes_`       | `TLShoes_`   |
 |            | `TAShoes_`  |                  |              |
 
-## GUIDE - Making Basic Assets for XLGM
+## 3. GUIDE - Making Basic Assets for XLGM
 Here's the walkthrough guide on getting assets from Blender > Unity > Skater XL.
 
 1. <a href="#blender">Blender Steps</a>
