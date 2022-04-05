@@ -112,7 +112,7 @@ The guide is broken up into 4 parts:
 4. <a href="https://github.com/redgouf/XLGM/wiki/%5BGUIDE%5D-Making-Basic-Assets,-Part-4-%5BAdd-AssetBundle-to-XLGM%5D"> Ready for Skater XL Steps</a>
 
 ***
-### [GUIDE] Making Basic Assets, Part 1 [Blender]
+### Part 1 [Blender]
 
 **Blender**
 1. Open the "`Skater Rigged for XLGM.blend`" project in Blender
@@ -183,7 +183,7 @@ Gradient color in-between will move the mesh slightly <br>
 16. You are done with Blender!
 
 
-### [GUIDE] Making Basic Assets, Part 2 [XLGM Script Setup]
+### Part 2 [XLGM Script Setup]
 **XL Gear Modifier script preparation**
 
 1.  Find and Open the zip of the `XL Gear Modifier` mod
@@ -192,7 +192,7 @@ Gradient color in-between will move the mesh slightly <br>
 <a href="https://cdn.discordapp.com/attachments/801933735309606953/801951084859752458/Screenshot_18.png"  target="_blank">
 <img src="https://cdn.discordapp.com/attachments/801933735309606953/801951084859752458/Screenshot_18.png" width=300></a>
 
-### [GUIDE] Making Basic Assets, Part 3 [Unity & Creating the AssetBundle]
+### Part 3 [Unity & Creating the AssetBundle]
 **Unity**
 
 **Project Setup**
@@ -268,7 +268,7 @@ Gradient color in-between will move the mesh slightly <br>
 1. Click "`Build`" !!!!!!!
 
 
-### [GUIDE] Making Basic Assets, Part 4 [Add AssetBundle to XLGM]
+### Part 4 [Add AssetBundle to XLGM]
 
 **Ready for Skater XL**
 
