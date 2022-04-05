@@ -291,6 +291,10 @@ Gradient color in-between will move the mesh slightly <br>
 <a href="https://cdn.discordapp.com/attachments/801933735309606953/801968005919408149/Screenshot_1.png"  target="_blank">
 <img src="https://cdn.discordapp.com/attachments/801933735309606953/801968005919408149/Screenshot_1.png" width=300></a>
 
+
+***
+
+
 ## 4. Skeletal Meshes, Export Settings
 1. Make sure your mesh is rigged and matched to an armature that starts with the first bone as `Skater_Root`
 2. Make sure the item is weighted. Otherwise, the item will float away.
@@ -300,11 +304,11 @@ Gradient color in-between will move the mesh slightly <br>
 
 ![](https://i.imgur.com/V8LRRvi.png)
 
+
 ***
 
 
-
-## 3. Workflows
+## 5. Workflows
 Category, Default Gear
 
 This gear workflow is intended to be used for meshes that use the same UV Map as one that already exists in the game. The mesh should pull all default and custom textures that fit that meshes prefix.
@@ -316,7 +320,10 @@ Category, "Wildcard" Gear
 TBD
 
 
-## 7. Beta Creator Testing
+***
+
+
+## 6. Beta Creator Testing
 ### Assets to include with beta release
 
 Hats:
@@ -376,6 +383,10 @@ Misc:
 Facial Hair:
 - [x] All Facial Hair
 
+
+***
+
+
 ## 7. Custom Textures for Pro Gear
 Custom texturing pro gear is available through the gear menu, much like custom texturing the standard meshes.
 
@@ -388,7 +399,7 @@ Here's a list of file prefixes that can be used to apply textures to pro gear:
 | `ESShoes_` | `TAPants_`  | `BWShoes_`       | `TLShoes_`   |
 |            | `TAShoes_`  |                  |              |
 
-## 9. Additional
+## 8. Additional
 ### Tinting Hair and Facial Hair
 
 [![](https://media.discordapp.net/attachments/852588650994073625/852589155648274432/Screenshot_3.png)](https://youtu.be/V5k8Bxq7gEE)
@@ -411,4 +422,12 @@ https://youtu.be/V5k8Bxq7gEE
 
 ### How To Mirror a Shoe Properly
 
+[![](https://cdn.discordapp.com/attachments/852588650994073625/883099494940540958/Screen_Shot_2021-09-02_at_4.21.33_PM.png)](https://youtu.be/E9u3AwPN9Jw)
+
+https://youtu.be/E9u3AwPN9Jw
+
 ### How To Switch clothing and models from A Pose to T Pose
+
+[![](https://cdn.discordapp.com/attachments/852588650994073625/883099617749778492/Screen_Shot_2021-09-02_at_4.22.24_PM.png)](https://www.youtube.com/watch?v=YYZpWzdsZ4Q)
+
+https://www.youtube.com/watch?v=YYZpWzdsZ4Q
