@@ -282,43 +282,6 @@ Gradient color in-between will move the mesh slightly <br>
 <a href="https://cdn.discordapp.com/attachments/801933735309606953/801968005919408149/Screenshot_1.png"  target="_blank">
 <img src="https://cdn.discordapp.com/attachments/801933735309606953/801968005919408149/Screenshot_1.png" width=300></a>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## 4. Skeletal Meshes, Export Settings
 1. Make sure your mesh is rigged and matched to an armature that starts with the first bone as `Skater_Root`
 2. Make sure the item is weighted. Otherwise, the item will float away.
@@ -328,26 +291,6 @@ Gradient color in-between will move the mesh slightly <br>
 
 
 ![](https://i.imgur.com/V8LRRvi.png)
-
-## 5. Tinting Hair and Facial Hair
-
-[![](https://media.discordapp.net/attachments/852588650994073625/852589155648274432/Screenshot_3.png)](https://youtu.be/V5k8Bxq7gEE)
-
-https://youtu.be/V5k8Bxq7gEE
-
-1. Add your texture image to photoshop
-1. Add a Saturation/Hue Layer
-   1. Enable "Colorize" checkbox
-   1. Set Saturation to white
-   1. Adjust Lightness to make the hair closest to light grey, without losing hair strand details (NEVER MAKE IT SOLID WHITE)
-1. Add a Levels layer (if needed)
-   1. Adjust the darks/lights so you can get the hair as close to a light grey as you can, but still maintain the dark spots and highlights that the texture has.
-1. Add solid color layer
-   1. Change layer blend mode to "Multiply"
-1. ALT+Click between color layer and hair texture
-1. Change hair color with the Solid Color layer
-1. Export as PNG
-1. Enjoy.
 
 ## 6. Workflows
 Category, Default Gear
@@ -421,7 +364,7 @@ Misc:
 Facial Hair:
 - [x] All Facial Hair
 
-## 8. Custom Textures for Pro Gear
+## 7. Custom Textures for Pro Gear
 Custom texturing pro gear is available through the gear menu, much like custom texturing the standard meshes.
 
 Here's a list of file prefixes that can be used to apply textures to pro gear:
@@ -432,3 +375,28 @@ Here's a list of file prefixes that can be used to apply textures to pro gear:
 | `ESPants_` | `TAShirt_`  | `BWPants_`       | `TLPants_`   |
 | `ESShoes_` | `TAPants_`  | `BWShoes_`       | `TLShoes_`   |
 |            | `TAShoes_`  |                  |              |
+
+## 9. Additional
+### Tinting Hair and Facial Hair
+
+[![](https://media.discordapp.net/attachments/852588650994073625/852589155648274432/Screenshot_3.png)](https://youtu.be/V5k8Bxq7gEE)
+
+https://youtu.be/V5k8Bxq7gEE
+
+1. Add your texture image to photoshop
+1. Add a Saturation/Hue Layer
+   1. Enable "Colorize" checkbox
+   1. Set Saturation to white
+   1. Adjust Lightness to make the hair closest to light grey, without losing hair strand details (NEVER MAKE IT SOLID WHITE)
+1. Add a Levels layer (if needed)
+   1. Adjust the darks/lights so you can get the hair as close to a light grey as you can, but still maintain the dark spots and highlights that the texture has.
+1. Add solid color layer
+   1. Change layer blend mode to "Multiply"
+1. ALT+Click between color layer and hair texture
+1. Change hair color with the Solid Color layer
+1. Export as PNG
+1. Enjoy.
+
+### How To Mirror a Shoe Properly
+
+### How To Switch clothing and models from A Pose to T Pose
