@@ -1,4 +1,9 @@
 Archival of XLGM v1.5 Documentation
+
+
+***
+
+
 ## 1. Prerequisites
 You'll need the following tools/software in order to create assets to be used in XLGearModifier:
 * **Blender** - https://www.blender.org/
@@ -99,7 +104,10 @@ These are the `ScriptableObject`s that are used by `XL Gear Modifier`.  You can 
 * **Texture Mask PBR** - This is the default mask map the shader will use unless the user supplies an override in the Gear folder.  If left blank, an empty mask map will be used.
 
 
-## 3. [GUIDE] Making Basic Assets
+***
+
+
+## 2. [GUIDE] Making Basic Assets
 Welcome!
 
 This guide will explain how you can get your clothing assets from Blender -> Unity -> Skater XL.
@@ -111,7 +119,10 @@ The guide is broken up into 4 parts:
 3. <a href="#part-3-unity--creating-the-assetbundle"> Unity Steps </a>
 4. <a href="#part-4-add-assetbundle-to-xlgm"> Ready for Skater XL Steps </a>
 
+
 ***
+
+
 ### Part 1 [Blender]
 
 **Blender**
@@ -181,7 +192,6 @@ Gradient color in-between will move the mesh slightly <br>
 <img src="https://cdn.discordapp.com/attachments/801933735309606953/801948948473708564/Screenshot_28.png" width=300></a>
 
 16. You are done with Blender!
-
 
 ### Part 2 [XLGM Script Setup]
 **XL Gear Modifier script preparation**
@@ -267,7 +277,6 @@ Gradient color in-between will move the mesh slightly <br>
 1. Click "`Advanced`" and change "`Compression`" to be "`Chunk Based Compression (LZ4)`".
 1. Click "`Build`" !!!!!!!
 
-
 ### Part 4 [Add AssetBundle to XLGM]
 
 **Ready for Skater XL**
@@ -289,10 +298,13 @@ Gradient color in-between will move the mesh slightly <br>
 4. Click File > Export > FBX and set your preferences. Save the preferences so you can easily swap to that loadout when exporting.
 5. Import FBX to Unity!
 
-
 ![](https://i.imgur.com/V8LRRvi.png)
 
-## 6. Workflows
+***
+
+
+
+## 3. Workflows
 Category, Default Gear
 
 This gear workflow is intended to be used for meshes that use the same UV Map as one that already exists in the game. The mesh should pull all default and custom textures that fit that meshes prefix.
