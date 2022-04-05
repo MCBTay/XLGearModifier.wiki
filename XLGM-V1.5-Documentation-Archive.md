@@ -31,7 +31,7 @@ You'll need the following tools/software in order to create assets to be used in
 <a href="https://cdn.discordapp.com/attachments/801933735309606953/801962743544020992/Screenshot_35.png"  target="_blank">
 <img src="https://cdn.discordapp.com/attachments/801933735309606953/801962743544020992/Screenshot_35.png" width=300></a>
 
-#### XLGearModifier.Unity.dll
+### XLGearModifier.Unity.dll
 `XLGearModifier.Unity.dll` is an assembly that contains scripts for asset creators to get the most out of creating assets for `XL Gear Modifier`.  These script names are all prefixed with `XLGM` such that they're easier to find in the Unity Editor.  This assembly is loaded by `XL Gear Modifier` at runtime, so no need to worry about delivering this script with your assets. 
 
 **NOTE:** Use of at least one of these scripts is **required** to put your assets into `XL Gear Modifier`.
