@@ -80,7 +80,7 @@ You'll need the following tools/software in order to create assets to be used in
 ***
 These are the `ScriptableObject`s that are used by `XL Gear Modifier`.  You can create any of these by right clicking and hovering `Create`.  You should find these three objects at the top of the list.  
 
-### XLGM Alpha Mask Texture Info
+#### XLGM Alpha Mask Texture Info
 * This was a class that was taken directly from `SkaterXL` but will hopefully be extracted soon into a DLL that we can use directly in our projects.  Use this to set alpha mask textures on the material of a particular mesh.
 * **Type** - This is the location to which the `Threshold` will be applied. 
   * `Arms`, `Chest`, `Legs`, `Feet`, `PantsWaist` 
@@ -92,7 +92,7 @@ These are the `ScriptableObject`s that are used by `XL Gear Modifier`.  You can 
   * `Arms`, `Chest`, `Legs`, `Feet`, `PantsWaist`
 * **Threshold** - The threshold to be evaluated.
 
-### XLGM Texture Set
+#### XLGM Texture Set
 * Used to provide a default set of textures for a mesh.  Generally will be sued when the mesh is **not** based on default gear.  If you leave any of the three fields blank, there are default "empty" textures that the mod will fall back on.
 * **Texture Color** - This is the default texture the shader will use unless the user supplies an override in the Gear folder.  If left blank, an empty albedo will be used.
 * **Texture Normal Map** - This is the default normal map the shader will use unless the user supplies an override in the Gear folder.  If left blank, an empty normal map will be used.
