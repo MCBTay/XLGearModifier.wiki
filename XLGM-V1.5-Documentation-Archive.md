@@ -1,75 +1,103 @@
 Archival of XLGM v1.5 Documentation
-## 1. Beta Creator Testing
-### Assets to include with beta release
+## 1. Prerequisites
+You'll need the following tools/software in order to create assets to be used in XLGearModifier:
+* **Blender** - https://www.blender.org/
+* **Unity** - SkaterXL runs on `2019.3.15`, but we've used `2019.4.8` with no issues (https://unity3d.com/unity/whats-new/2019.4.8).  You **cannot** use 2020 as the asset bundles generated will not be able to be read by the mod.
+* **Asset Bundle Browser** - This is a package in Unity.  Instructions to install it can be found [here](https://github.com/redgouf/XLGM/wiki/Installing-Asset-Bundle-Browser).
+* **XLGearModifier.Unity.dll** - This DLL contains the scripts you'll need to use in your Unity project in order for your assets to get recognized by the mod.  More details about this DLL and the scripts contained within can be found [here](https://github.com/redgouf/XLGM/wiki/XLGearModifier.Unity.dll).
 
-Hats:
-- [x] Backwards Dad Hat
-- [x] Backwards Dad Hat (For Zach Hair)
-- [x] Backwards Dad Hat (For Hair)
-- [x] Backwards Snapback
-- [x] Backwards Snapback 2
-- [x] JBoogie Nike SB Snapback
-- [x] JBoogie Vans Ropehat
-- [x] Skimask 1
-- [x] Skimask 2
+### Installing Asset Bundle Browser
+1. Copy the link to the latest version of "Asset Bundles Browser" - this is how we will make our mesh packages work with Skater XL. <br>
+> https://github.com/Unity-Technologies/AssetBundles-Browser/archive/1.7.0.zip <br><br>
+1. In Unity, click "`Window > Package Manager`"
 
-Hair:
-- [x] Zach Hair (For Backwards Dad Hat)
-- [x] Counterpart Hair (For Forwards Hats)
-- [x] Any (or all) Dawg Hairs
+<a href="https://cdn.discordapp.com/attachments/801933735309606953/801962728281473034/Screenshot_31.png"  target="_blank">
+<img src="https://cdn.discordapp.com/attachments/801933735309606953/801962728281473034/Screenshot_31.png" width=300></a>
 
-Tops:
-- [x] Button Up (Open Top Button)
-- [x] Button Up (Open Full)
-- [x] Shirt (for Button Up [Open Full])
-- [x] Shirt Longer Sleeves
-- [x] Longsleeve Undershirt
-- [x] Tank Top
-- [x] Hoodie (Hood Up)
-- [x] Hoodie (Hood Down)
-- [x] Hoodie Unzipped (Jacket)
-- [x] Hoodie Unzipped Hood Up (Jacket)
-- [x] Hoodie Unzipped (Shirt)
+3. Click the "+" icon and select "`Add package from GIT url...`"
+1. Paste the direct download link to the .zip of the Asset Bundle Browser.
 
-Bottoms:
-- [x] Cargo Shorts
-- [x] Pants Fixed Waist 2
-- [x] Pants Cropped
-- [x] Pants Cropped Cuffed
-- [x] Straight Leg Cuffed
-- [x] Male Skinny Jeans
-- [x] Evan Smith Pants Fixed
-- [x] Tom Asta Pants Fix
-- [x] Tiago Pants Fix
+<a href="https://cdn.discordapp.com/attachments/801933735309606953/801962732353749012/Screenshot_33.png"  target="_blank">
+<img src="https://cdn.discordapp.com/attachments/801933735309606953/801962732353749012/Screenshot_33.png" width=300></a>
 
-Feet:
-- [x] Mid Socks
-- [x] Nike - Air Jordan Dunk Retro
-- [x] Nike - Blazer Mids
-- [x] Adidas - Busenitz
-- [x] Adidas - Superstar
-- [x] Adidas - Tyshawn
-- [x] Converse All-Star Low 2
-- [x] SXL Alpha Shoes
-- [x] Vans - Authentics
+5. Look through the list, find, and click on "`Asset Bundle Browser`" and Click "`Install`".
+1. Click "`Window > AssetBundle Browser`". A new pop-up window will appear.
 
-Misc:
-- [x] All Misc
+<a href="https://cdn.discordapp.com/attachments/801933735309606953/801962736707436575/Screenshot_34.png"  target="_blank">
+<img src="https://cdn.discordapp.com/attachments/801933735309606953/801962736707436575/Screenshot_34.png" width=300></a>
 
-Facial Hair:
-- [x] All Facial Hair
+7. Drag and Drop the new window tab to the right of your "`Inspector`" tab.
 
-## 2. Custom Textures for Pro Gear
-Custom texturing pro gear is available through the gear menu, much like custom texturing the standard meshes.
+<a href="https://cdn.discordapp.com/attachments/801933735309606953/801962743544020992/Screenshot_35.png"  target="_blank">
+<img src="https://cdn.discordapp.com/attachments/801933735309606953/801962743544020992/Screenshot_35.png" width=300></a>
 
-Here's a list of file prefixes that can be used to apply textures to pro gear:
+### XLGearModifier.Unity.dll
+`XLGearModifier.Unity.dll` is an assembly that contains scripts for asset creators to get the most out of creating assets for `XL Gear Modifier`.  These script names are all prefixed with `XLGM` such that they're easier to find in the Unity Editor.  This assembly is loaded by `XL Gear Modifier` at runtime, so no need to worry about delivering this script with your assets. 
 
-| Evan Smith | Tom Asta    | Brandon Westgate | Tiago Lemos  |
-| ---------- | ----------- | ---------------- | -----------  |
-| `ESShirt_` | `TABonnet_` | `BWHoodie_`      | `TLSweater_` |
-| `ESPants_` | `TAShirt_`  | `BWPants_`       | `TLPants_`   |
-| `ESShoes_` | `TAPants_`  | `BWShoes_`       | `TLShoes_`   |
-|            | `TAShoes_`  |                  |              |
+**NOTE:** Use of at least one of these scripts is **required** to put your assets into `XL Gear Modifier`.
+
+### XLGM Clothing Gear Metadata
+* **Display Name** - This is the name that will be displayed in the menu.  If left blank, we will use the prefab name.
+* **Prefix** - This is the 'prefix' or 'type' associated with the mesh. This will be used in order for the mod to know which mesh to load but also to know which textures to load.  Arguably more important for meshes that are not based on default gear.  Examples from the base game would be MHatDad or FHatDad.
+* **Sprite** - This is the sprite/icon that will be used in the menu.
+  * `Headwear`, `Top`, `Shoes`, `Bottom`, `Socks`, `Wildcard`, `FacialHair`, `Hair`
+* **Category** - This is the category of the gear and will dictate which category folder the mesh shows up in.
+  * `Hair`, `Headwear`, `Top`, `Bottom`, `Shoes`
+* **Is Layerable** - This checkbox allows a mesh to be 'layerable' over it's own gear slot.  For example, you could apply two separate shirt meshes at the same time if they're both layerable.
+* **Texturing**
+  * **Base On Default Gear** - Use this for a mesh that has a close UV to one of the original meshes.  Allows you to re-use the existing textures/prefixes associated with the base mesh.
+    * **Base Hair Style** - This is the list of base hair styles in the game.
+      * `MHairAfroShort`, `MHairAfroLong`, `MHairCounterpart`, `MHairCurlyLong`, `MHairCurlyShort`, `MHairDreads`, `MHairPompadour`, `MHairSidepart`, `MHairSpikt`, `MHairWavy`, `FHairBraidedPonyTail`, `FHairShortPonytail`, `FHairStraightBun`
+    * **Base Headwear Type** - This is the list of base headwear styles in the game.
+      * `MHat5Panel`, `MHatBeanieCuffed`, `MHatDad`, `MHatSnapback`, `FHatDad`, `TABonnet`
+    * **Base Shoe Type** - This is the list of base shoes in the game.
+      * `MShoes`, `MShoesDCHyde`, `MShoesDCHyde2`, `MShoesDCKalisVulc`, `MShoesEmericaLacedRomero`, `MShoesEmericaSpankyG6`, `MShoesEmericaWinoG6`, `MShoesESAccelSlim`, `MShoesESAccelSlimPlus`, `MShoesESSilo`, `MShoesEtniesCallicut`, `MShoesEtniesFader`, `MShoesEtniesMarana`, `MShoesLakaiCambridge`, `MShoesLakaiNewport`, `MShoesLakaSheffield`, `MShoesNewBalance255`, `MShoesNewBalance288S`, `MShoesNewBalance913`, `MShoesNewBalanceFoy306`, `MShoesVansKyleWalker2`, `FShoes`, `FShoesDCHyde`, `FShoesDCKalisVulc`, `FShoesEmericaLacedRomero`, `FShoesEmericaWinoG6`, `FShoesESAccelSlim`, `FShoesESAccelSlimPlus`, `FShoesEtniesCallicut`, `FShoesEtniesMarana`, `FShoesLakaiNewport`, `FShoesLakaiSheffield`, `FShoesNewBalance306`, `FShoesNewBalance913`, `FShoesVansKyleWalker2`, `ESShoes`, `TAShoes`, `BWShoes`, `TLShoes`
+    * **Base Top Type** - This is the list of base top styles in the game.
+      * `MHoodie`, `MShirt`, `MShirtLong`, `MShirtButtonLong`, `MSweater`, `FShirt`, `ESShirt`, `TAShirt`, `BWHoodie`, `TLSweater`
+    * **Base Bottom Type** - This is the list of base bottom styles in the game.
+      * `MPants`, `MPantsDenim`, `MPantsSweat`, `MShortsDenim`,	`MShortsKhaki`,	`FPantsDenim`, `ESPants`, `TAPants`, `BWPants`, `TLPants`
+* **Texture Set** - Defines a default texture set for a mesh that is not based on default gear.  Includes color/albedo, normal map, and mask map.  It's one of our custom `ScriptableObjects`, called `XLGM Texture Set`.
+* **Alpha Mask Thresholds** - Set the threshold(s) for various alpha masks when this mesh is applied.  It will add it to the gear template if it is not already defined, or override it if it is.  Typically used for masking various areas of the body.
+* **Material Alpha Masks** - Set the alpha masks on this mesh's material.  The one that makes the most sense here is a location of `PantsWaist` as the other types are meant to apply to the body.
+
+### XLGM Board Gear Metadata (not currently being worked on, YMMV)
+* **Display Name** - This is the name that will be displayed in the menu.  If left blank, we will use the prefab name.
+* **Prefix** - This is the 'prefix' or 'type' associated with the mesh. This will be used in order for the mod to know which mesh to load but also to know which textures to load.  Arguably more important for meshes that are not based on default gear.  Examples from the base game would be MHatDad or FHatDad.
+* **Category** - This is the category of the gear and will dictate which category folder the mesh shows up in.
+  * `Deck`, `Griptape`, `Trucks`, `Wheels`
+* **Texturing**
+  * `Base On Default Gear` - Use this for a mesh that has a close UV to one of the original meshes.  Allows you to re-use the existing textures/prefixes associated with the base mesh.
+    * **Base Truck Style** - This is the list of base truck styles in the game.
+      * `Trucks`, `TrucksIndependent`, `TrucksThunder`, `TrucksVenture`
+    * **NOTE:** There are no drop downs for `Deck`, `Griptape`, or `Wheels`.
+### `XLGM Skater Metadata`
+* **Display Name** - This is the name that will be displayed in the menu.  If left blank, we will use the prefab name.
+* **Prefix** - This is the 'prefix' or 'type' associated with the mesh. This will be used in order for the mod to know which mesh to load but also to know which textures to load.  Arguably more important for meshes that are not based on default gear.  Examples from the base game would be MHatDad or FHatDad.
+* **BasedOn** - Determines which skater's gear you'd like to use.
+  * `Male`, `Female`
+* **Texture Sets** - This is a list of `XLGM Texture Set`s that will be mapped over to the new meshes materials.
+
+***
+These are the `ScriptableObject`s that are used by `XL Gear Modifier`.  You can create any of these by right clicking and hovering `Create`.  You should find these three objects at the top of the list.  
+
+### XLGM Alpha Mask Texture Info
+* This was a class that was taken directly from `SkaterXL` but will hopefully be extracted soon into a DLL that we can use directly in our projects.  Use this to set alpha mask textures on the material of a particular mesh.
+* **Type** - This is the location to which the `Threshold` will be applied. 
+  * `Arms`, `Chest`, `Legs`, `Feet`, `PantsWaist` 
+* **Texture** - The texture to be used.
+
+### XLGM Gear Alpha Mask Config
+* This was a class that was taken directly from `SkaterXL` but will hopefully be extracted soon into a DLL that we can use directly in our projects.  Use this in order to control the alpha masking done on a particular mesh. 
+* **Mask Location** - This is the location to which the `Threshold` will be applied. 
+  * `Arms`, `Chest`, `Legs`, `Feet`, `PantsWaist`
+* **Threshold** - The threshold to be evaluated.
+
+### XLGM Texture Set
+* Used to provide a default set of textures for a mesh.  Generally will be sued when the mesh is **not** based on default gear.  If you leave any of the three fields blank, there are default "empty" textures that the mod will fall back on.
+* **Texture Color** - This is the default texture the shader will use unless the user supplies an override in the Gear folder.  If left blank, an empty albedo will be used.
+* **Texture Normal Map** - This is the default normal map the shader will use unless the user supplies an override in the Gear folder.  If left blank, an empty normal map will be used.
+* **Texture Mask PBR** - This is the default mask map the shader will use unless the user supplies an override in the Gear folder.  If left blank, an empty mask map will be used.
+
 
 ## 3. GUIDE - Making Basic Assets for XLGM
 Here's the walkthrough guide on getting assets from Blender > Unity > Skater XL.
@@ -318,69 +346,75 @@ Example; MHatSnapback - turning the snap back hat mesh backwards. Same UV, there
 Category, "Wildcard" Gear
 TBD
 
-## 7. XLGearModifier.Unity.dll
-`XLGearModifier.Unity.dll` is an assembly that contains scripts for asset creators to get the most out of creating assets for `XL Gear Modifier`.  These script names are all prefixed with `XLGM` such that they're easier to find in the Unity Editor.  This assembly is loaded by `XL Gear Modifier` at runtime, so no need to worry about delivering this script with your assets. 
 
-**NOTE:** Use of at least one of these scripts is **required** to put your assets into `XL Gear Modifier`.
+## 7. Beta Creator Testing
+### Assets to include with beta release
 
-### `XLGM Clothing Gear Metadata`
-* `Display Name` - This is the name that will be displayed in the menu.  If left blank, we will use the prefab name.
-* `Prefix` - This is the 'prefix' or 'type' associated with the mesh. This will be used in order for the mod to know which mesh to load but also to know which textures to load.  Arguably more important for meshes that are not based on default gear.  Examples from the base game would be MHatDad or FHatDad.
-* `Sprite` - This is the sprite/icon that will be used in the menu.
-  * `Headwear`, `Top`, `Shoes`, `Bottom`, `Socks`, `Wildcard`, `FacialHair`, `Hair`
-* `Category` - This is the category of the gear and will dictate which category folder the mesh shows up in.
-  * `Hair`, `Headwear`, `Top`, `Bottom`, `Shoes`
-* `Is Layerable` - This checkbox allows a mesh to be 'layerable' over it's own gear slot.  For example, you could apply two separate shirt meshes at the same time if they're both layerable.
-* **Texturing**
-  * `Base On Default Gear` - Use this for a mesh that has a close UV to one of the original meshes.  Allows you to re-use the existing textures/prefixes associated with the base mesh.
-    * `Base Hair Style` - This is the list of base hair styles in the game.
-      * `MHairAfroShort`, `MHairAfroLong`, `MHairCounterpart`, `MHairCurlyLong`, `MHairCurlyShort`, `MHairDreads`, `MHairPompadour`, `MHairSidepart`, `MHairSpikt`, `MHairWavy`, `FHairBraidedPonyTail`, `FHairShortPonytail`, `FHairStraightBun`
-    * `Base Headwear Type` - This is the list of base headwear styles in the game.
-      * `MHat5Panel`, `MHatBeanieCuffed`, `MHatDad`, `MHatSnapback`, `FHatDad`, `TABonnet`
-    * `Base Shoe Type` - This is the list of base shoes in the game.
-      * `MShoes`, `MShoesDCHyde`, `MShoesDCHyde2`, `MShoesDCKalisVulc`, `MShoesEmericaLacedRomero`, `MShoesEmericaSpankyG6`, `MShoesEmericaWinoG6`, `MShoesESAccelSlim`, `MShoesESAccelSlimPlus`, `MShoesESSilo`, `MShoesEtniesCallicut`, `MShoesEtniesFader`, `MShoesEtniesMarana`, `MShoesLakaiCambridge`, `MShoesLakaiNewport`, `MShoesLakaSheffield`, `MShoesNewBalance255`, `MShoesNewBalance288S`, `MShoesNewBalance913`, `MShoesNewBalanceFoy306`, `MShoesVansKyleWalker2`, `FShoes`, `FShoesDCHyde`, `FShoesDCKalisVulc`, `FShoesEmericaLacedRomero`, `FShoesEmericaWinoG6`, `FShoesESAccelSlim`, `FShoesESAccelSlimPlus`, `FShoesEtniesCallicut`, `FShoesEtniesMarana`, `FShoesLakaiNewport`, `FShoesLakaiSheffield`, `FShoesNewBalance306`, `FShoesNewBalance913`, `FShoesVansKyleWalker2`, `ESShoes`, `TAShoes`, `BWShoes`, `TLShoes`
-    * `Base Top Type` - This is the list of base top styles in the game.
-      * `MHoodie`, `MShirt`, `MShirtLong`, `MShirtButtonLong`, `MSweater`, `FShirt`, `ESShirt`, `TAShirt`, `BWHoodie`, `TLSweater`
-    * `Base Bottom Type` - This is the list of base bottom styles in the game.
-      * `MPants`, `MPantsDenim`, `MPantsSweat`, `MShortsDenim`,	`MShortsKhaki`,	`FPantsDenim`, `ESPants`, `TAPants`, `BWPants`, `TLPants`
-* `Texture Set` - Defines a default texture set for a mesh that is not based on default gear.  Includes color/albedo, normal map, and mask map.  It's one of our custom `ScriptableObjects`, called `XLGM Texture Set`.
-* `Alpha Mask Thresholds` - Set the threshold(s) for various alpha masks when this mesh is applied.  It will add it to the gear template if it is not already defined, or override it if it is.  Typically used for masking various areas of the body.
-* `Material Alpha Masks` - Set the alpha masks on this mesh's material.  The one that makes the most sense here is a location of `PantsWaist` as the other types are meant to apply to the body.
+Hats:
+- [x] Backwards Dad Hat
+- [x] Backwards Dad Hat (For Zach Hair)
+- [x] Backwards Dad Hat (For Hair)
+- [x] Backwards Snapback
+- [x] Backwards Snapback 2
+- [x] JBoogie Nike SB Snapback
+- [x] JBoogie Vans Ropehat
+- [x] Skimask 1
+- [x] Skimask 2
 
-### `XLGM Board Gear Metadata`
-* `Display Name` - This is the name that will be displayed in the menu.  If left blank, we will use the prefab name.
-* `Prefix` - This is the 'prefix' or 'type' associated with the mesh. This will be used in order for the mod to know which mesh to load but also to know which textures to load.  Arguably more important for meshes that are not based on default gear.  Examples from the base game would be MHatDad or FHatDad.
-* `Category` - This is the category of the gear and will dictate which category folder the mesh shows up in.
-  * `Deck`, `Griptape`, `Trucks`, `Wheels`
-* **Texturing**
-  * `Base On Default Gear` - Use this for a mesh that has a close UV to one of the original meshes.  Allows you to re-use the existing textures/prefixes associated with the base mesh.
-    * `Base Truck Style` - This is the list of base truck styles in the game.
-      * `Trucks`, `TrucksIndependent`, `TrucksThunder`, `TrucksVenture`
-    * **NOTE:** There are no drop downs for `Deck`, `Griptape`, or `Wheels`.
-### `XLGM Skater Metadata`
-* `Display Name` - This is the name that will be displayed in the menu.  If left blank, we will use the prefab name.
-* `Prefix` - This is the 'prefix' or 'type' associated with the mesh. This will be used in order for the mod to know which mesh to load but also to know which textures to load.  Arguably more important for meshes that are not based on default gear.  Examples from the base game would be MHatDad or FHatDad.
-* `BasedOn` - Determines which skater's gear you'd like to use.
-  * `Male`, `Female`
-* `Texture Sets` - This is a list of `XLGM Texture Set`s that will be mapped over to the new meshes materials.
+Hair:
+- [x] Zach Hair (For Backwards Dad Hat)
+- [x] Counterpart Hair (For Forwards Hats)
+- [x] Any (or all) Dawg Hairs
 
-***
-These are the `ScriptableObject`s that are used by `XL Gear Modifier`.  You can create any of these by right clicking and hovering `Create`.  You should find these three objects at the top of the list.  
+Tops:
+- [x] Button Up (Open Top Button)
+- [x] Button Up (Open Full)
+- [x] Shirt (for Button Up [Open Full])
+- [x] Shirt Longer Sleeves
+- [x] Longsleeve Undershirt
+- [x] Tank Top
+- [x] Hoodie (Hood Up)
+- [x] Hoodie (Hood Down)
+- [x] Hoodie Unzipped (Jacket)
+- [x] Hoodie Unzipped Hood Up (Jacket)
+- [x] Hoodie Unzipped (Shirt)
 
-### `XLGM Alpha Mask Texture Info`
-* This was a class that was taken directly from `SkaterXL` but will hopefully be extracted soon into a DLL that we can use directly in our projects.  Use this to set alpha mask textures on the material of a particular mesh.
-* `Type` - This is the location to which the `Threshold` will be applied. 
-  * `Arms`, `Chest`, `Legs`, `Feet`, `PantsWaist` 
-* `Texture` - The texture to be used.
+Bottoms:
+- [x] Cargo Shorts
+- [x] Pants Fixed Waist 2
+- [x] Pants Cropped
+- [x] Pants Cropped Cuffed
+- [x] Straight Leg Cuffed
+- [x] Male Skinny Jeans
+- [x] Evan Smith Pants Fixed
+- [x] Tom Asta Pants Fix
+- [x] Tiago Pants Fix
 
-### `XLGM Gear Alpha Mask Config`
-* This was a class that was taken directly from `SkaterXL` but will hopefully be extracted soon into a DLL that we can use directly in our projects.  Use this in order to control the alpha masking done on a particular mesh. 
-* `Mask Location` - This is the location to which the `Threshold` will be applied. 
-  * `Arms`, `Chest`, `Legs`, `Feet`, `PantsWaist`
-* `Threshold` - The threshold to be evaluated.
+Feet:
+- [x] Mid Socks
+- [x] Nike - Air Jordan Dunk Retro
+- [x] Nike - Blazer Mids
+- [x] Adidas - Busenitz
+- [x] Adidas - Superstar
+- [x] Adidas - Tyshawn
+- [x] Converse All-Star Low 2
+- [x] SXL Alpha Shoes
+- [x] Vans - Authentics
 
-### `XLGM Texture Set`
-* Used to provide a default set of textures for a mesh.  Generally will be sued when the mesh is **not** based on default gear.  If you leave any of the three fields blank, there are default "empty" textures that the mod will fall back on.
-* `Texture Color` - This is the default texture the shader will use unless the user supplies an override in the Gear folder.  If left blank, an empty albedo will be used.
-* `Texture Normal Map` - This is the default normal map the shader will use unless the user supplies an override in the Gear folder.  If left blank, an empty normal map will be used.
-* `Texture Mask PBR` - This is the default mask map the shader will use unless the user supplies an override in the Gear folder.  If left blank, an empty mask map will be used.
+Misc:
+- [x] All Misc
+
+Facial Hair:
+- [x] All Facial Hair
+
+## 8. Custom Textures for Pro Gear
+Custom texturing pro gear is available through the gear menu, much like custom texturing the standard meshes.
+
+Here's a list of file prefixes that can be used to apply textures to pro gear:
+
+| Evan Smith | Tom Asta    | Brandon Westgate | Tiago Lemos  |
+| ---------- | ----------- | ---------------- | -----------  |
+| `ESShirt_` | `TABonnet_` | `BWHoodie_`      | `TLSweater_` |
+| `ESPants_` | `TAShirt_`  | `BWPants_`       | `TLPants_`   |
+| `ESShoes_` | `TAPants_`  | `BWShoes_`       | `TLShoes_`   |
+|            | `TAShoes_`  |                  |              |
