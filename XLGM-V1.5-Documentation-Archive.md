@@ -113,7 +113,7 @@ The guide is broken up into 4 parts:
 
 ***
 
-#### **Blender**
+**Blender**
 1. Open the "`Skater Rigged for XLGM.blend`" project in Blender
 1. At this point, you'll see a few things:
 - Collection > Male Assets > `Hats`, `Hair`, `Tops`, `Bottoms`, `Feet`, `Misc`, `Game Body`
@@ -192,7 +192,7 @@ Gradient color in-between will move the mesh slightly <br>
 <img src="https://cdn.discordapp.com/attachments/801933735309606953/801951084859752458/Screenshot_18.png" width=300></a>
 
 ### [GUIDE] Making Basic Assets, Part 3 [Unity & Creating the AssetBundle]
-#### **Unity**
+**Unity**
 
 **Project Setup**
 
@@ -269,7 +269,7 @@ Gradient color in-between will move the mesh slightly <br>
 
 ### [GUIDE] Making Basic Assets, Part 4 [Add AssetBundle to XLGM]
 
-#### **Ready for Skater XL**
+**Ready for Skater XL**
 
 1. Find the location of the AssetBundle that was built.
 1. Copy the file and Paste it into your "`C:\Users\<name>\Documents\SkaterXL\XLGearModifier\Asset Packs`" directory
