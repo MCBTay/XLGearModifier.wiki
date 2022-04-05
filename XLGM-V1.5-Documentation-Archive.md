@@ -106,10 +106,10 @@ This guide will explain how you can get your clothing assets from Blender -> Uni
 
 The guide is broken up into 4 parts:
 
-1. <a href="https://github.com/redgouf/XLGM/wiki/%5BGUIDE%5D-Making-Basic-Assets,-Part-1-%5BBlender%5D">Blender Steps</a>
-2. <a href="https://github.com/redgouf/XLGM/wiki/%5BGUIDE%5D-Making-Basic-Assets,-Part-2-%5BXLGM-Script-Setup%5D">XL Gear Modifier script preparation Steps</a>
-3. <a href="https://github.com/redgouf/XLGM/wiki/%5BGUIDE%5D-Making-Basic-Assets,-Part-3-%5BUnity-&-Creating-the-AssetBundle%5D">Unity Steps</a>
-4. <a href="https://github.com/redgouf/XLGM/wiki/%5BGUIDE%5D-Making-Basic-Assets,-Part-4-%5BAdd-AssetBundle-to-XLGM%5D"> Ready for Skater XL Steps</a>
+1. <a href="#part-1-blender"> Blender Steps </a>
+2. <a href="#part-2-xlgm-script-setup"> XL Gear Modifier script preparation Steps </a>
+3. <a href="#part-3-unity--creating-the-assetbundle"> Unity Steps </a>
+4. <a href="#part-4-add-assetbundle-to-xlgm"> Ready for Skater XL Steps </a>
 
 ***
 ### Part 1 [Blender]
