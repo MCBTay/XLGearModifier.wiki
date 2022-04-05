@@ -31,12 +31,12 @@ You'll need the following tools/software in order to create assets to be used in
 <a href="https://cdn.discordapp.com/attachments/801933735309606953/801962743544020992/Screenshot_35.png"  target="_blank">
 <img src="https://cdn.discordapp.com/attachments/801933735309606953/801962743544020992/Screenshot_35.png" width=300></a>
 
-### XLGearModifier.Unity.dll
+#### XLGearModifier.Unity.dll
 `XLGearModifier.Unity.dll` is an assembly that contains scripts for asset creators to get the most out of creating assets for `XL Gear Modifier`.  These script names are all prefixed with `XLGM` such that they're easier to find in the Unity Editor.  This assembly is loaded by `XL Gear Modifier` at runtime, so no need to worry about delivering this script with your assets. 
 
 **NOTE:** Use of at least one of these scripts is **required** to put your assets into `XL Gear Modifier`.
 
-### XLGM Clothing Gear Metadata
+#### XLGM Clothing Gear Metadata
 * **Display Name** - This is the name that will be displayed in the menu.  If left blank, we will use the prefab name.
 * **Prefix** - This is the 'prefix' or 'type' associated with the mesh. This will be used in order for the mod to know which mesh to load but also to know which textures to load.  Arguably more important for meshes that are not based on default gear.  Examples from the base game would be MHatDad or FHatDad.
 * **Sprite** - This is the sprite/icon that will be used in the menu.
@@ -60,7 +60,7 @@ You'll need the following tools/software in order to create assets to be used in
 * **Alpha Mask Thresholds** - Set the threshold(s) for various alpha masks when this mesh is applied.  It will add it to the gear template if it is not already defined, or override it if it is.  Typically used for masking various areas of the body.
 * **Material Alpha Masks** - Set the alpha masks on this mesh's material.  The one that makes the most sense here is a location of `PantsWaist` as the other types are meant to apply to the body.
 
-### XLGM Board Gear Metadata (not currently being worked on, YMMV)
+#### XLGM Board Gear Metadata (not currently being worked on, YMMV)
 * **Display Name** - This is the name that will be displayed in the menu.  If left blank, we will use the prefab name.
 * **Prefix** - This is the 'prefix' or 'type' associated with the mesh. This will be used in order for the mod to know which mesh to load but also to know which textures to load.  Arguably more important for meshes that are not based on default gear.  Examples from the base game would be MHatDad or FHatDad.
 * **Category** - This is the category of the gear and will dictate which category folder the mesh shows up in.
@@ -70,7 +70,7 @@ You'll need the following tools/software in order to create assets to be used in
     * **Base Truck Style** - This is the list of base truck styles in the game.
       * `Trucks`, `TrucksIndependent`, `TrucksThunder`, `TrucksVenture`
     * **NOTE:** There are no drop downs for `Deck`, `Griptape`, or `Wheels`.
-### `XLGM Skater Metadata`
+#### `XLGM Skater Metadata`
 * **Display Name** - This is the name that will be displayed in the menu.  If left blank, we will use the prefab name.
 * **Prefix** - This is the 'prefix' or 'type' associated with the mesh. This will be used in order for the mod to know which mesh to load but also to know which textures to load.  Arguably more important for meshes that are not based on default gear.  Examples from the base game would be MHatDad or FHatDad.
 * **BasedOn** - Determines which skater's gear you'd like to use.
@@ -86,7 +86,7 @@ These are the `ScriptableObject`s that are used by `XL Gear Modifier`.  You can 
   * `Arms`, `Chest`, `Legs`, `Feet`, `PantsWaist` 
 * **Texture** - The texture to be used.
 
-### XLGM Gear Alpha Mask Config
+#### XLGM Gear Alpha Mask Config
 * This was a class that was taken directly from `SkaterXL` but will hopefully be extracted soon into a DLL that we can use directly in our projects.  Use this in order to control the alpha masking done on a particular mesh. 
 * **Mask Location** - This is the location to which the `Threshold` will be applied. 
   * `Arms`, `Chest`, `Legs`, `Feet`, `PantsWaist`
