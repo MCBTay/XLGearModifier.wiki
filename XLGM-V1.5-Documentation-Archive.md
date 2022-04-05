@@ -99,7 +99,7 @@ These are the `ScriptableObject`s that are used by `XL Gear Modifier`.  You can 
 * **Texture Mask PBR** - This is the default mask map the shader will use unless the user supplies an override in the Gear folder.  If left blank, an empty mask map will be used.
 
 
-## 3. [GUIDE] Making Basic Assets, Part 1 [Blender]
+## 3. [GUIDE] Making Basic Assets
 Welcome!
 
 This guide will explain how you can get your clothing assets from Blender -> Unity -> Skater XL.
@@ -112,6 +112,7 @@ The guide is broken up into 4 parts:
 4. <a href="https://github.com/redgouf/XLGM/wiki/%5BGUIDE%5D-Making-Basic-Assets,-Part-4-%5BAdd-AssetBundle-to-XLGM%5D"> Ready for Skater XL Steps</a>
 
 ***
+### [GUIDE] Making Basic Assets, Part 1 [Blender]
 
 **Blender**
 1. Open the "`Skater Rigged for XLGM.blend`" project in Blender
