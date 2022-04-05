@@ -400,7 +400,7 @@ Here's a list of file prefixes that can be used to apply textures to pro gear:
 |            | `TAShoes_`  |                  |              |
 
 ## 8. Additional
-### Tinting Hair and Facial Hair
+### How To Tint Hair and Facial Hair
 
 [![](https://media.discordapp.net/attachments/852588650994073625/852589155648274432/Screenshot_3.png)](https://youtu.be/V5k8Bxq7gEE)
 
@@ -431,3 +431,9 @@ https://youtu.be/E9u3AwPN9Jw
 [![](https://cdn.discordapp.com/attachments/852588650994073625/883099617749778492/Screen_Shot_2021-09-02_at_4.22.24_PM.png)](https://www.youtube.com/watch?v=YYZpWzdsZ4Q)
 
 https://www.youtube.com/watch?v=YYZpWzdsZ4Q
+
+### How To Setup and Import Shoes
+
+[![](https://media.discordapp.net/attachments/852588650994073625/859932354151710730/Screenshot_8.png)](https://youtu.be/k0fQx9aKSTU)
+
+https://youtu.be/k0fQx9aKSTU
