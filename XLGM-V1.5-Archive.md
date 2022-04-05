@@ -1,4 +1,4 @@
-# Archival of XLGM v1.5 Documentation
+Archival of XLGM v1.5 Documentation
 
 ### Assets to include with beta release
 
