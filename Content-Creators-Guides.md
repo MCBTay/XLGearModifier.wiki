@@ -17,8 +17,8 @@
    1. Drag the Mesh from the Project to the Scene
    1. Drag the Mesh from the Scene back to your Project folder. This will create a Prefab
 1. 🔷**Double Click your new Prefab to edit.**
-1. 🔷**Click "Add New Component" and search using the term `XLGM`**
-   1. Add the `XLGM Clothing` Script
+1. 🔷**Click `Add Component` and search using the term `XLGM`**
+   1. Add the `XLGM Clothing Gear` Script
 1. 🔷**Update the Script**
    1. Display Name (used for the Menu)
    1. Creator Name (your name!)
@@ -33,7 +33,7 @@
    1. Is Layerable (this will allow multiple items to be equipped at the same time from the same category)
    1. Based on Default (when ON, this will allow you to target the already in-game prefixes to pull textures from, such as `MPants` or `ESShirt` etc)
    1. Prefix Alias (this will allow your mesh to target a different set of textures, using the same prefix - such as pointing `Hoodie Hood Up` and `Hoodie Hood Down` to the same single texture set)
-   1. Click `Prepare XLGM Prefab` button
+   1. Click `Prepare XLGM Clothing` button
       1. This will update the `Mesh` with the proper scripts in order to work
 1. 🔷**Open the Mesh in the Prefab list**
    1. Checkbox ON `Update When Offscreen`. (Note: when this is off, at certain angles in-game, the mesh will disappear!)
@@ -53,6 +53,10 @@
 
 ### Blender
 
+1. 🔷**Setup**
+1. 🔷**Armature**
+1. 🔷**Exports**
+
 ### Unity
 
 1. 🔷**Import your Skater Mesh**
@@ -64,12 +68,12 @@
    1. Drag the Mesh from the Project to the Scene
    1. Drag the Mesh from the Scene back to your Project folder. This will create a Prefab
 1. 🔷**Double Click your new Prefab to edit.**
-1. 🔷**Click "Add New Component" and search using the term `XLGM`**
+1. 🔷**Click `Add Component` and search using the term `XLGM`**
    1. Add the `XLGM Character` Script
 1. 🔷**Update the Script**
    1. Give the Character a Display Name (used for the Menu)
    1. Give the Character a prefix
-   1. Click `Prepare XLGM Prefab` button
+   1. Click `Prepare XLGM Skater` button
       1. This will update the `Mesh` with the proper scripts in order to work
 1. 🔷**Open the Mesh in the Prefab list**
    1. Checkbox ON `Update When Offscreen`. (Note: when this is off, at certain angles in-game, the mesh will disappear!)
