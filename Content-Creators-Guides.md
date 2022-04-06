@@ -48,6 +48,7 @@
 
 🚩**Notes**🚩
 1. Make sure your Display name does not have any special characters ( such as `+ & ( ) - _` )
+1. Make sure your prefix name does not have any special characters
 
 
 ***
@@ -93,5 +94,6 @@
 
 🚩**Notes**🚩
 1. Make sure your Display name does not have any special characters ( such as `+ & ( ) - _` )
+1. Make sure your prefix name does not have any special characters
 1. Make sure your MaterialID's are set properly
    1. MaterialID's cannot have any spaces or special characters
