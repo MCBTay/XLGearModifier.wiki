@@ -2,7 +2,8 @@
 
 ### Gameplay
 1. Custom eyes!
-1. 
+1. Custom skaters!
+1. Texturing the skate shop!
 
 ### Unity Editor
 1. XLGMClothing Script
