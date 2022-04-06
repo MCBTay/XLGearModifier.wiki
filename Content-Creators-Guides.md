@@ -41,7 +41,7 @@
       1. Review `MaterialController` Scripts and make sure that MaterialIDs are present
       1. Review `PrefabController` Script
 1. 🔷**Drag the Prefab into your AssetBundles list to create a new AssetBundle for this Character.**
-   1. You can alternatively drag the prefab into an existing AssetBundle in order to add multiple prefabs to a single bundle.**
+   1. You can alternatively drag the prefab into an existing AssetBundle in order to add multiple prefabs to a single bundle.
 
 ***
 
@@ -76,8 +76,8 @@
       1. Review `Materials`
       1. Review `MaterialController` Scripts and make sure that MaterialIDs are present
       1. Review `PrefabController` Script
-1. 🔷**Drag the Prefab into your AssetBundles list to create a new AssetBundle for this Character.
-   1. You can alternatively drag the prefab into an existing AssetBundle in order to add multiple prefabs to a single bundle.**
+1. 🔷**Drag the Prefab into your AssetBundles list to create a new AssetBundle for this Character.**
+   1. You can alternatively drag the prefab into an existing AssetBundle in order to add multiple prefabs to a single bundle.
 
 
 🚩**Notes**🚩
