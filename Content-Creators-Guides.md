@@ -46,6 +46,10 @@
 1. 🔷**Drag the Prefab into your AssetBundles list to create a new AssetBundle for this Character.**
    1. You can alternatively drag the prefab into an existing AssetBundle in order to add multiple prefabs to a single bundle.
 
+🚩**Notes**🚩
+1. Make sure your Display name does not have any special characters ( such as `+ & ( ) - _` )
+
+
 ***
 
 
