@@ -1,5 +1,5 @@
 ### Gameplay
-1. Works on the latest Alpha branch (SXL 1.2.5.7)
+1. Works on the latest Alpha branch (SXL 1.2.5.5)
 1. Custom skaters!
 1. Texturing the skate shop!
 
