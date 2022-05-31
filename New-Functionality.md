@@ -1,7 +1,5 @@
-{Flesh this out}
-
 ### Gameplay
-1. Custom eyes!
+1. Works on the latest Alpha branch (SXL 1.2.5.7)
 1. Custom skaters!
 1. Texturing the skate shop!
 
@@ -9,4 +7,4 @@
 1. XLGMClothing Script
    1. "Alias" textures allow for multiple meshes to use a single 'texture' prefix
    1. "Alpha Mask" integrated into script
-   1. 
+   1. "Creator Name" shows your name next to the item in the "What's Equipped?" Menu
