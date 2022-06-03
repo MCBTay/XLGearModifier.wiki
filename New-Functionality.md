@@ -2,6 +2,7 @@
 1. Works on the latest Alpha branch (SXL 1.2.5.5)
 1. Custom skaters!
 1. Texturing the skate shop!
+1. "What's Equipped?" Menu has been overhauled and is now actually helpful
 
 ### Unity Editor
 1. XLGMClothing Script
