@@ -2,24 +2,24 @@
 
 ### Blender
 
-1. 🔷**Setup**
-1. 🔷**Armature**
-1. 🔷**Exports**
+1. **Setup**
+1. **Armature**
+1. **Exports**
 
 ### Unity
 
-1. 🔷**Import your Clothing Mesh**
-1. 🔷**Extract the Material and Textures from the mesh to your Unity Editor**
+1. **Import your Clothing Mesh**
+1. **Extract the Material and Textures from the mesh to your Unity Editor**
    1. Open the Mesh Object and click `Extract Materials` and make a materials folder for your mesh (this helps for organization)
    1. Open the Mesh Object and click `Extract Textures`
       1. If this option is available, you will need to manually import your character textures for the materials to be assigned properly
-1. 🔷**Create a Prefab of your mesh**
+1. **Create a Prefab of your mesh**
    1. Drag the Mesh from the Project to the Scene
    1. Drag the Mesh from the Scene back to your Project folder. This will create a Prefab
-1. 🔷**Double Click your new Prefab to edit.**
-1. 🔷**Click `Add Component` and search using the term `XLGM`**
+1. **Double Click your new Prefab to edit.**
+1. **Click `Add Component` and search using the term `XLGM`**
    1. Add the `XLGM Clothing Gear` Script
-1. 🔷**Update the Script**
+1. **Update the Script**
    1. Display Name (used for the Menu)
    1. Creator Name (your name!)
    1. Skater (Male or Female)
@@ -35,7 +35,7 @@
    1. Prefix Alias (this will allow your mesh to target a different set of textures, using the same prefix - such as pointing `Hoodie Hood Up` and `Hoodie Hood Down` to the same single texture set)
    1. Click `Prepare XLGM Clothing` button
       1. This will update the `Mesh` with the proper scripts in order to work
-1. 🔷**Open the Mesh in the Prefab list**
+1. **Open the Mesh in the Prefab list**
    1. Checkbox ON `Update When Offscreen`. (Note: when this is off, at certain angles in-game, the mesh will disappear!)
    1. Update your Materials with the proper Texture and settings (such as Base Color texture, Normal texture, MaskPBR texture, smoothness value, alpha clip, double-sided, etc)
    1. Drag your Extracted Materials onto the proper slots of the Mesh, to ensure the mesh is using the Materials you have manually updated
@@ -43,7 +43,7 @@
       1. Review `Materials`
       1. Review `MaterialController` Scripts and make sure that MaterialIDs are present
       1. Review `PrefabController` Script
-1. 🔷**Drag the Prefab into your AssetBundles list to create a new AssetBundle for this Gear.**
+1. **Drag the Prefab into your AssetBundles list to create a new AssetBundle for this Gear.**
    1. You can alternatively drag the prefab into an existing AssetBundle in order to add multiple prefabs to a single bundle.
 
 🚩**Notes**🚩
@@ -58,29 +58,29 @@
 
 ### Blender
 
-1. 🔷**Setup**
-1. 🔷**Armature**
-1. 🔷**Exports**
+1. **Setup**
+1. **Armature**
+1. **Exports**
 
 ### Unity
 
-1. 🔷**Import your Skater Mesh**
-1. 🔷**Extract the Material and Textures from the mesh to your Unity Editor**
+1. **Import your Skater Mesh**
+1. **Extract the Material and Textures from the mesh to your Unity Editor**
    1. Open the Mesh Object and click `Extract Materials` and make a materials folder for your mesh (this helps for organization)
    1. Open the Mesh Object and click `Extract Textures`
       1. If this option is available, you will need to manually import your character textures for the materials to be assigned properly
-1. 🔷**Create a Prefab of your mesh**
+1. **Create a Prefab of your mesh**
    1. Drag the Mesh from the Project to the Scene
    1. Drag the Mesh from the Scene back to your Project folder. This will create a Prefab
-1. 🔷**Double Click your new Prefab to edit.**
-1. 🔷**Click `Add Component` and search using the term `XLGM`**
+1. **Double Click your new Prefab to edit.**
+1. **Click `Add Component` and search using the term `XLGM`**
    1. Add the `XLGM Character` Script
-1. 🔷**Update the Script**
+1. **Update the Script**
    1. Give the Character a Display Name (used for the Menu)
    1. Give the Character a prefix
    1. Click `Prepare XLGM Skater` button
       1. This will update the `Mesh` with the proper scripts in order to work
-1. 🔷**Open the Mesh in the Prefab list**
+1. **Open the Mesh in the Prefab list**
    1. Checkbox ON `Update When Offscreen`. (Note: when this is off, at certain angles in-game, the mesh will disappear!)
    1. Update your Materials with the proper Texture and settings (such as Base Color texture, Normal texture, MaskPBR texture, smoothness value, alpha clip, double-sided, etc)
    1. Drag your Extracted Materials onto the proper slots of the Mesh, to ensure the mesh is using the Materials you have manually updated
@@ -88,7 +88,7 @@
       1. Review `Materials`
       1. Review `MaterialController` Scripts and make sure that MaterialIDs are present
       1. Review `PrefabController` Script
-1. 🔷**Drag the Prefab into your AssetBundles list to create a new AssetBundle for this Character.**
+1. **Drag the Prefab into your AssetBundles list to create a new AssetBundle for this Character.**
    1. You can alternatively drag the prefab into an existing AssetBundle in order to add multiple prefabs to a single bundle.
 
 
