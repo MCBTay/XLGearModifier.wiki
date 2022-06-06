@@ -1,5 +1,11 @@
 ## Custom Gear
 
+## Adding Scripts to Unity
+1. Open your (High Definition Resolution Pipeline) Unity project
+1. Click `Assets -> Import Package -> Custom Package...`
+1. Find the file downloaded called `XLGearModifier_SDK.2.0.0.unitypackage`
+1. Click Import
+
 ### Blender
 
 1. **Setup**
