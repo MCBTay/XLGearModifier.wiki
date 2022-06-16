@@ -11,7 +11,7 @@ Now.... onto the guide...
 
 ## Adding Scripts to Unity
 
-### Setup
+### Fresh Unity Project Setup (non XLGM v1.5 script upgrade)
 1. Open your (High Definition Resolution Pipeline) Unity project
 
 1. Click `Assets -> Import Package -> Custom Package...`
