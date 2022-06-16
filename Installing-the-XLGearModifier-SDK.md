@@ -1,4 +1,4 @@
-## ⚠️ ⚠️ ⚠️ WARNING!!!!! ⚠️ ⚠️ ⚠️ 
+## ⚠️⚠️ WARNING!!!!! ⚠️⚠️ 
 
 Before you attempt to upgrade your Unity project from XLGM 1.5 --> XLGM 2.0 scripts, PLEASE BACK UP YOUR PROJECT FOLDER.
 
