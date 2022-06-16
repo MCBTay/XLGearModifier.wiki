@@ -75,13 +75,6 @@
 
 
 ## Custom Characters
-
-### Blender
-
-1. **Setup**
-1. **Armature**
-1. **Exports**
-
 ### Unity
 
 1. **Import your Skater Mesh**
