@@ -63,7 +63,6 @@
    1. You can alternatively drag the prefab into an existing AssetBundle in order to add multiple prefabs to a single bundle.
    ![Screenshot_33](https://user-images.githubusercontent.com/13354972/172207330-2b34b23b-866e-41e4-b2b9-10792c5e3f41.png)
 
-
-🚩**Notes**🚩
+## 🗒️ **Notes** 🗒️ 
 1. Make sure your Display name does not have any special characters ( such as `+ & ( ) - _` )
 1. Make sure your prefix name does not have any special characters
