@@ -7,7 +7,7 @@ We will not be held responsible for breaking your assets and we will probably no
 ***
 
 
-
+## Installation Instructions
 1. Open your (High Definition Resolution Pipeline) Unity project
 1. 🛠️ **If you're upgrade your existing XLGM 1.5 project:** 🛠️ 
     1. Locate your existing version of `XLGearModifier.Unity.dll` in your project and delete it.  This will cause all of your assets to reimport.  Let your project finish the reimport before continuing.
