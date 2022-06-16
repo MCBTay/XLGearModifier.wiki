@@ -1,3 +1,9 @@
+# ⚠️ ⚠️ ⚠️ WARNING!!!!! ⚠️ ⚠️ ⚠️ 
+
+Before you attempt to upgrade your Unity project from XLGM 1.5 --> XLGM 2.0 scripts, PLEASE BACK UP YOUR PROJECT FOLDER.
+We will not be held responsible for breaking your assets and we will probably not help you for whatever crazy fuckery will happen.
+
+
 1. Open your (High Definition Resolution Pipeline) Unity project
 1. 🛠️ **If you're upgrade your existing XLGM 1.5 project:** 🛠️ 
     1. Locate your existing version of `XLGearModifier.Unity.dll` in your project and delete it.  This will cause all of your assets to reimport.  Let your project finish the reimport before continuing.
