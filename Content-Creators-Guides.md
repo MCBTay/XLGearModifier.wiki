@@ -6,23 +6,31 @@ Before you attempt to upgrade your Unity project from XLGM 1.5 --> XLGM 2.0 scri
 
 We will not be held responsible for breaking your assets and we will probably not help you for whatever crazy fuckery will happen.
 
-
 Now.... onto the guide...
 
 ## Adding Scripts to Unity
 
 ### Unity Project Setup
 1. Open your (High Definition Resolution Pipeline) Unity project
+1. **If you're upgrade your existing XLGM 1.5 project:**
+1. 1. Locate your existing version of `XLGearModifier.Unity.dll` in your project and delete it.  This will cause all of your assets to reimport.  Let your project finish the reimport before continuing.
+1. Install `XLGearModifier_SDK.unitypackage`.  
+    1. There are two ways you can install it:
+        - Via the Assets menu
+            1. Click `Assets -> Import Package -> Custom Package...`
+            ![Screenshot_13](https://user-images.githubusercontent.com/13354972/172196842-e1954039-2a40-4d5f-b4b9-01fb41286045.png)
 
-1. Click `Assets -> Import Package -> Custom Package...`
-![Screenshot_13](https://user-images.githubusercontent.com/13354972/172196842-e1954039-2a40-4d5f-b4b9-01fb41286045.png)
+            1. Find the file downloaded called `XLGearModifier_SDK.2.0.0.unitypackage`
+            ![Screenshot_14](https://user-images.githubusercontent.com/13354972/172196908-57a6a57d-0339-4512-aea9-186363e36f88.png)
+        
+        - By double clicking
+            1.  Give the Unity project you'd like to install the XLGearModifier_SDK to focus.  Then go find the `XLGearModifier_SDK.unitypackage` you downloaded and double click it.
 
-1. Find the file downloaded called `XLGearModifier_SDK.2.0.0.unitypackage`
-![Screenshot_14](https://user-images.githubusercontent.com/13354972/172196908-57a6a57d-0339-4512-aea9-186363e36f88.png)
-![Screenshot_15](https://user-images.githubusercontent.com/13354972/172196874-f9ebc0e2-a8f3-4527-978c-499582388a64.png)
+    1. Dialog will be shown showing all of the assets.
+    ![Screenshot_15](https://user-images.githubusercontent.com/13354972/172196874-f9ebc0e2-a8f3-4527-978c-499582388a64.png)
 
-1. Click Import                
-![Screenshot_17](https://user-images.githubusercontent.com/13354972/172197069-d0a532fb-a3df-431a-99b7-be68fd3d6704.png)
+    1. Click Import.  This will install the SDK into `Assets/XLGM_SDK` by default.              
+    ![Screenshot_17](https://user-images.githubusercontent.com/13354972/172197069-d0a532fb-a3df-431a-99b7-be68fd3d6704.png)
 
 
 ## Custom Gear
