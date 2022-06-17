@@ -323,7 +323,7 @@ TBD
 ***
 
 
-## 6. Custom Textures for Pro Gear
+## 5. Custom Textures for Pro Gear
 Custom texturing pro gear is available through the gear menu, much like custom texturing the standard meshes.
 
 Here's a list of file prefixes that can be used to apply textures to pro gear:
@@ -335,7 +335,7 @@ Here's a list of file prefixes that can be used to apply textures to pro gear:
 | `ESShoes_` | `TAPants_`  | `BWShoes_`       | `TLShoes_`   |
 |            | `TAShoes_`  |                  |              |
 
-## 7. Additional
+## 6. Additional
 ### How To Tint Hair and Facial Hair
 
 [![](https://media.discordapp.net/attachments/852588650994073625/852589155648274432/Screenshot_3.png)](https://youtu.be/V5k8Bxq7gEE)
