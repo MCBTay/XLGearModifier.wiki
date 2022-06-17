@@ -1,1 +1,26 @@
-New tools
+Various editor tools have been written over the last few months that we found helpful/useful and wanted to include them as a part of the mod.  If you've properly installed the XLGearModifier SDK and your Unity project is buildable, then you should see a new XLGM entry in your menu bar.
+
+## Menu Tools
+### Reserialize All Prefabs
+Searches for all of the prefabs in your project and attempts to save them.  This will force all of your serialized data (the data contained in your `.prefab` file) to get updated.
+
+### Ensure Prefab Meshes Have Material Controllers
+Searches for all of the prefabs in your project with an XLGMClothingGearMetadata script attached to them.  For each one it finds, it will find all Skinned Mesh Renderers.  For every Skinned Mesh Renderer found, a MaterialController component will get created if it does not already exist.  Lastly, `FindTargets()` is called on the MaterialController.
+
+### Ensure Prefab Meshes Have Gear Prefab Controllers
+Searches for all of the prefabs in your project with an XLGMClothingGearMetadata script attached to them.  For each one it finds, it will find all Skinned Mesh Renderers.  For every Skinned Mesh Renderer found, a GearPrefabController component will get created if it does not already exist.  Lastly, `PreparePrefab()` is called on the GearPrefabController.
+
+### Find Missing or Invalid Material Controllers
+Searches for all of the prefabs in your project with an XLGMClothingGearMetadata script attached to them.  For each one it finds, it will find all Skinned Mesh Renderers.  For every Skinned Mesh Renderer found, it will check if a MaterialController exists.  If a MaterialController does not exist, a warning will be logged to the Unity Editor console.  If a MaterialController does exist, it will check if it has targets.  If it does not have targets, a warning will be logged to the Unity Editor console.
+
+### Find Missing or Invalid Gear Prefab Controllers
+Searches for all of the prefabs in your project with an XLGMClothingGearMetadata script attached to them.  For each one it finds, it will find all Skinned Mesh Renderers.  For every Skinned Mesh Renderer found, it will check if a GearPrefabController exists.  If a GearPrefabController does not exist, a warning will be logged to the Unity Editor console.  If a GearPrefabController does exist, it will check if it has bones and a root bone name.  If it does not have bones or a root bone name, a warning will be logged to the Unity Editor console.
+
+### About
+Displays a small dialog showing the version of the XLGearModifier SDK that's being used as well as the version of SkaterXL that SDK is intended for.
+
+### Upgrade From 1.5/Upgrade Prefabs
+This upgrades yo shit.
+
+### Upgrade From 1.5/Clear Progress Bar
+There are cases where running the Upgrade Prefabs script above will "freeze" or get hung on particular assets.  When that happens, the progress bar will stay open, and because it's a dialog, you can't interact with other parts of the editor.  Use this script to clear the progress bar.
