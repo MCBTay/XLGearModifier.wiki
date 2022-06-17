@@ -31,16 +31,20 @@ There are cases where running the Upgrade Prefabs script above will "freeze" or 
 ## Inspector Tools
 Several custom inspectors have been written in order to make things a little easier to manage or deal with.  These were very much inspired by some of the things we saw in SkaterXL's own SDK.  In fact, some of them are clones due to the fact it seems Easy Day has no real intention of releasing the SDK to the masses.
 
-### CharacterBodyTemplate
-
-### CharacterGearTemplate
-
 ### Gear Prefab Controller
+A button is added, `Prepare Prefab` that calls the `PreparePrefab()` method, which is SkaterXL code.  This method ensures that the root bone name and bones collection are set appropriately based on the Skinned Mesh Renderer.
 
 ### Material Controller
+A button is added, `Find Targets` that calls the `FindTargets()` method, which is SkaterXL code.  This method ensures that the targets collection is set appropriately based on the configured Renderers.
 
 ### XLGM Clothing Gear Metadata
-- Now, when BaseOnDefaultGear is checked, _only_ the appropriate base style drop down appears instead of all of them.
-- A button is added, `Prepare XLGM Clothing` that loops through all of the Skinned Mesh Renderers that are a part of the prefab and ensures they have MaterialControllers and GearPrefabControllers.
+A button is added, `Prepare XLGM Clothing` that loops through all of the Skinned Mesh Renderers that are a part of the prefab and ensures they have MaterialControllers and GearPrefabControllers.
+
+### CharacterGearTemplate
+Because the CharacterGearTemplate is now a part of XLGM Clothing Gear Metadata, a custom property drawer was written to only show what is applicable to the creator and to ensure the labels and tooltips make sense.
 
 ### XLGM Skater Metadata
+A button is added, `Prepare XLGM Skater` that loops through all of the Skinned Mesh Renderers that are a part of the prefab and ensures they have MaterialControllers and GearPrefabControllers.
+
+### CharacterBodyTemplate
+Because the CharacterBodyTemplate is now a part of XLGM Skater Metadata, a custom property drawer was written to only show what is applicable to the creator and to ensure the labels and tooltips make sense.
