@@ -1,5 +1,11 @@
 Home
 
+## What's New
+- [New Functionality](https://github.com/MCBTay/XLGearModifier/wiki/New-Functionality)
+    - [How to Texture the Skateshop]()
+    - [Alias - What Is It?]()
+- [🐛 Fixes](https://github.com/MCBTay/XLGearModifier/wiki/Fixes)
+
 ## Content Creators Guides
 - [Installing the XLGearModifier SDK](https://github.com/MCBTay/XLGearModifier/wiki/Installing-the-XLGearModifier-SDK)
 - Preparing Your Mesh in Blender
@@ -9,7 +15,7 @@ Home
   - [Importing Your Clothing Mesh into Unity](https://github.com/MCBTay/XLGearModifier/wiki/Importing-Your-Clothing-Mesh-into-Unity)
   - [Importing Your Skater Mesh into Unity](https://github.com/MCBTay/XLGearModifier/wiki/Importing-Your-Skater-Mesh-into-Unity)
 
-## XLGM v1.5 Doc Archive
+### XLGM v1.5 Doc Archive
 1. [Prerequisites](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#1-prerequisites)
     - [Installing Asset Bundle Browser](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#installing-asset-bundle-browser)
     - [XLGearModifier.Unity.dll](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#xlgearmodifierunitydll)
