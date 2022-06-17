@@ -11,6 +11,7 @@ Home
 
 ## XLGM v1.5 Doc Archive
 1. [Prerequisites](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#1-prerequisites)
+  - Installing Asset Bundle Browser
 1. [[GUIDE] Making Basic Assets](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#2-guide-making-basic-assets)
 1. [Skeletal Meshes, Export Settings](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#3-skeletal-meshes-export-settings)
 1. [Workflows](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#4-workflows)
