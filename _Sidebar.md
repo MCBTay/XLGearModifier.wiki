@@ -3,7 +3,7 @@ Home
 ## What's New
 - [New Functionality](https://github.com/MCBTay/XLGearModifier/wiki/New-Functionality)
     - [How to Texture the Skateshop]()
-    - [Alias - What Is It?]()
+    - [Alias - What Is It?](https://github.com/MCBTay/XLGearModifier/wiki/Alias---What-Is-It%3F)
     - [New XLGM Editor Tools]()
 - [🐛 Fixes](https://github.com/MCBTay/XLGearModifier/wiki/Fixes)
 
