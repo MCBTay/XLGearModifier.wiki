@@ -1,41 +1,25 @@
-### Blender
-
 **Project Files**
 
 Male & Female Skeleton (with demo assets) - BLENDER FILE
-
-> Mega:
-> https://mega.nz/file/WZVHCYZC#OGMBWIaze_3hnld7EXZxraSsUI11CZ0zuAvJCnM4OLw
-
-> Google Drive:
-> https://drive.google.com/file/d/1mDxlsXx6_yYjOFiASA3NJCZ4TdjYnhXy/view?usp=sharing 
+- [Mega.nz](https://mega.nz/file/WZVHCYZC#OGMBWIaze_3hnld7EXZxraSsUI11CZ0zuAvJCnM4OLw)
+- [Google Drive](https://drive.google.com/file/d/1mDxlsXx6_yYjOFiASA3NJCZ4TdjYnhXy/view?usp=sharing)
 
 Everything is sorted into collection "folders".
 
+## Setup
+1. Open the `Skater Rigged for XLGM.blend` project in Blender
+1. At this point, you'll see many collections.  Inside each collection, you will find a selection of 'demo' assets to study and reference when making your own! `Armature1` is the skeleton. This skeleton is used for both the male and female.  The collections are as follows:
+    - Collection > Male Assets > `Hats`, `Hair`, `Tops`, `Bottoms`, `Feet`, `Misc`, `Game Body`
+    - Collection > Female Assets > `F Hats`, `F Hair`, `F Tops`, `F Bottoms`, `F Feet`, `F Misc`, `F Game Body`
+    - Skeleton - `Armature1`
 
-***
+![image](https://cdn.discordapp.com/attachments/801933735309606953/801933845234581524/Screenshot_4.png)
 
-
-**Setup**
-
-1 - Open the "`Skater Rigged for XLGM.blend`" project in Blender <br>
-2 - At this point, you'll see a few things: <br>
-- Collection > Male Assets > `Hats`, `Hair`, `Tops`, `Bottoms`, `Feet`, `Misc`, `Game Body`
-- Collection > Female Assets > `F Hats`, `F Hair`, `F Tops`, `F Bottoms`, `F Feet`, `F Misc`, `F Game Body`
-- Skeleton - `Armature1`
-
-Inside each collection, you will find a selection of 'demo' assets to study and reference when making your own!
-
-"`Armature1`" is the skeleton. This skeleton is used for both the male and female.
-
-<a href="https://cdn.discordapp.com/attachments/801933735309606953/801933845234581524/Screenshot_4.png"  target="_blank">
-<img src="https://cdn.discordapp.com/attachments/801933735309606953/801933845234581524/Screenshot_4.png" width=300></a>
-
-   2A. Turn "hide item" on/off with the 'eyeball' icon, to see or hide these demo items. <br>
-   2B. Turn on the "`Male Assets > Game Body > Body`" mesh, if you want to make clothing for the male. <br>
-   2C. Turn on the "`Female Assets > F Game Body > FemaleGeneric`" mesh, if you want to make clothing for the female. <br>
-
-** **NOTE: in this guide, we will make an item for the male skater** **
+### 🗒️ Notes
+- Turn "hide item" on/off with the 'eyeball' icon, to see or hide these demo items.
+- Turn on the "`Male Assets > Game Body > Body`" mesh, if you want to make clothing for the male.
+- Turn on the "`Female Assets > F Game Body > FemaleGeneric`" mesh, if you want to make clothing for the female.
+- In this guide, we will make an item for the male skater.
 
 3 - Modify, scale, and position your new clothing item.
 
