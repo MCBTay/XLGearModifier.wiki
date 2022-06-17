@@ -1,4 +1,4 @@
-[Home](https://github.com/MCBTay/XLGearModifier/wiki)
+[🏠 Home](https://github.com/MCBTay/XLGearModifier/wiki)
 
 ## What's Changed
 - [New Functionality](https://github.com/MCBTay/XLGearModifier/wiki/New-Functionality)
