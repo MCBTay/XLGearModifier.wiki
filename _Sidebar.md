@@ -8,3 +8,12 @@ Home
 - Importing Your Mesh into Unity
   - [Importing Your Clothing Mesh into Unity](https://github.com/MCBTay/XLGearModifier/wiki/Importing-Your-Clothing-Mesh-into-Unity)
   - [Importing Your Skater Mesh into Unity](https://github.com/MCBTay/XLGearModifier/wiki/Importing-Your-Skater-Mesh-into-Unity)
+
+## XLGM v1.5 Documentation Archive
+1. Prerequisites
+1. [GUIDE] Making Basic Assets
+1. Skeletal Meshes, Export Settings
+1. Workflows
+1. Beta Creator testing
+1. Custom Textures for Pro Gear
+1. Additional
