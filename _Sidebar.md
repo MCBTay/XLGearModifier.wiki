@@ -4,7 +4,7 @@ Home
 - [New Functionality](https://github.com/MCBTay/XLGearModifier/wiki/New-Functionality)
     - [How to Texture the Skateshop](https://github.com/MCBTay/XLGearModifier/wiki/How-to-Texture-the-Skateshop)
     - [Alias - What Is It?](https://github.com/MCBTay/XLGearModifier/wiki/Alias---What-Is-It%3F)
-    - [New XLGM Editor Tools](https://github.com/MCBTay/XLGearModifier/wiki/New-XLGM-Editor-Tools)
+    - [XLGM Editor Tools](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-Editor-Tools)
         - [Menu Tools](https://github.com/MCBTay/XLGearModifier/wiki/New-XLGM-Editor-Tools#menu-tools)
             - [Reserialize All Prefabs](https://github.com/MCBTay/XLGearModifier/wiki/New-XLGM-Editor-Tools#reserialize-all-prefabs)
             - [Ensure Prefab Meshes Have Material Controllers](https://github.com/MCBTay/XLGearModifier/wiki/New-XLGM-Editor-Tools#ensure-prefab-meshes-have-material-controllers)
