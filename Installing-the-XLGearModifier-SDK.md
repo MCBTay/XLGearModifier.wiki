@@ -6,6 +6,7 @@ We will not be held responsible for breaking your assets and we will probably no
 
 ***
 
+## What Is It?
 
 ## Installation Instructions
 1. Open your (High Definition Resolution Pipeline) Unity project
