@@ -308,7 +308,7 @@ Gradient color in-between will move the mesh slightly <br>
 ***
 
 
-## 5. Workflows
+## 4. Workflows
 Category, Default Gear
 
 This gear workflow is intended to be used for meshes that use the same UV Map as one that already exists in the game. The mesh should pull all default and custom textures that fit that meshes prefix.
@@ -323,7 +323,7 @@ TBD
 ***
 
 
-## 6. Beta Creator Testing
+## 5. Beta Creator Testing
 ### Assets to include with beta release
 
 Hats:
@@ -387,7 +387,7 @@ Facial Hair:
 ***
 
 
-## 7. Custom Textures for Pro Gear
+## 6. Custom Textures for Pro Gear
 Custom texturing pro gear is available through the gear menu, much like custom texturing the standard meshes.
 
 Here's a list of file prefixes that can be used to apply textures to pro gear:
@@ -399,7 +399,7 @@ Here's a list of file prefixes that can be used to apply textures to pro gear:
 | `ESShoes_` | `TAPants_`  | `BWShoes_`       | `TLShoes_`   |
 |            | `TAShoes_`  |                  |              |
 
-## 8. Additional
+## 7. Additional
 ### How To Tint Hair and Facial Hair
 
 [![](https://media.discordapp.net/attachments/852588650994073625/852589155648274432/Screenshot_3.png)](https://youtu.be/V5k8Bxq7gEE)
