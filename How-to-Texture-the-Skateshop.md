@@ -7,5 +7,7 @@ Now in XLGearModifier, there is support to allow you to customize these textures
 
 If any of these textures are found, they will be applied to the skateshop the next time you enter gear selection.
 
+ 🖼️ 🖼️ ** SCREEN SHOT HERE ** 🖼️ 🖼️ 
+
 ### 🗒️ Notes
 - Currently, only PNG is supported.  If there is enough demand for other file types (jpg/jpeg for example), we can look into adding support for those.
