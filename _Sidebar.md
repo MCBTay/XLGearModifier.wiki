@@ -9,7 +9,7 @@
         - [Inspector Tools](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-Editor-Tools#inspector-tools)
 - [🐛 Fixes](https://github.com/MCBTay/XLGearModifier/wiki/Fixes)
 
-## Content Creators Guides
+## 🛠️ Content Creators Guides
 - [Installing the XLGearModifier SDK](https://github.com/MCBTay/XLGearModifier/wiki/Installing-the-XLGearModifier-SDK)
 - Preparing Your Mesh in Blender
   - [Preparing Your Clothing Mesh in Blender](https://github.com/MCBTay/XLGearModifier/wiki/Preparing-Your-Clothing-Mesh-in-Blender)
