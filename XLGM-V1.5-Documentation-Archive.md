@@ -295,7 +295,7 @@ Gradient color in-between will move the mesh slightly <br>
 ***
 
 
-## 4. Skeletal Meshes, Export Settings
+## 3. Skeletal Meshes, Export Settings
 1. Make sure your mesh is rigged and matched to an armature that starts with the first bone as `Skater_Root`
 2. Make sure the item is weighted. Otherwise, the item will float away.
 3. Click the Mesh and `Ctrl + Click` the main armature from the list
