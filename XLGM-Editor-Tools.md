@@ -27,3 +27,20 @@ This is intended to be run as a part of upgrade an existing XLGearModifier 1.5 p
 
 #### Upgrade From 1.5/Clear Progress Bar
 There are cases where running the Upgrade Prefabs script above will "freeze" or get hung on particular assets.  When that happens, the progress bar will stay open, and because it's a dialog, you can't interact with other parts of the editor.  Use this script to clear the progress bar.
+
+## Inspector Tools
+Several custom inspectors have been written in order to make things a little easier to manage or deal with.  These were very much inspired by some of the things we saw in SkaterXL's own SDK.  In fact, some of them are clones due to the fact it seems Easy Day has no real intention of releasing the SDK to the masses.
+
+### CharacterBodyTemplate
+
+### CharacterGearTemplate
+
+### Gear Prefab Controller
+
+### Material Controller
+
+### XLGM Clothing Gear Metadata
+- Now, when BaseOnDefaultGear is checked, _only_ the appropriate base style drop down appears instead of all of them.
+- A button is added, `Prepare XLGM Clothing` that loops through all of the Skinned Mesh Renderers that are a part of the prefab and ensures they have MaterialControllers and GearPrefabControllers.
+
+### XLGM Skater Metadata
