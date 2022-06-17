@@ -1,0 +1,1 @@
+Skateshop texturing guide
