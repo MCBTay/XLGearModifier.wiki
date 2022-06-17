@@ -27,10 +27,10 @@ Home
 1. [Skeletal Meshes, Export Settings](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#3-skeletal-meshes-export-settings)
 1. [Workflows](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#4-workflows)
 1. [Beta Creator testing](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#5-beta-creator-testing)
-    - Assets to Include with Beta Release
+    - [Assets to Include with Beta Release](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#assets-to-include-with-beta-release)
 1. [Custom Textures for Pro Gear](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#6-custom-textures-for-pro-gear)
 1. [Additional](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#7-additional)
-    - How to Tint Hair and Facial Hair
-    - How to Mirror a Shoe Properly
-    - How to Setup and Import Shoes
-    - How to Switch Clothing and Models from A Pose to T Pose
+    - [How to Tint Hair and Facial Hair](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#how-to-tint-hair-and-facial-hair)
+    - [How to Mirror a Shoe Properly](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#how-to-mirror-a-shoe-properly)
+    - [How to Setup and Import Shoes](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#how-to-setup-and-import-shoes)
+    - [How to Switch Clothing and Models from A Pose to T Pose](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#how-to-switch-clothing-and-models-from-a-pose-to-t-pose)
