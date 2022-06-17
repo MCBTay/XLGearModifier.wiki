@@ -1,5 +1,4 @@
-**Project Files**
-
+## Project Files
 Male & Female Skeleton (with demo assets) - BLENDER FILE
 - [Mega.nz](https://mega.nz/file/WZVHCYZC#OGMBWIaze_3hnld7EXZxraSsUI11CZ0zuAvJCnM4OLw)
 - [Google Drive](https://drive.google.com/file/d/1mDxlsXx6_yYjOFiASA3NJCZ4TdjYnhXy/view?usp=sharing)
