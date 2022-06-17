@@ -1,0 +1,5 @@
+This new feature in XLGearModifier allows you to create an alias for your custom mesh.  You can think of it similar to how `Base on Default` gear works, except it's a free form field that you can type any other prefix into.  
+
+The easiest example of this to understand is for hair -- specifically the facial hair that came from Gear Utilities.  All meshes need to have unique prefixes, but all of the facial hair assets that came from Gear Utilities use the same textures.  Previously, you'd need to copy/paste the same texture over and over, renaming each one to have the proper meshes prefix in order to use it.  
+
+With this new alias feature, we've assigned all of these facial hair meshes to have an Alias of `gufacialhair`. This means that each one of these meshes can use textures for their defined prefix OR their alias.  You can now have a single `gufacialhair` texture that will apply to all of the meshes with that defined as an alias!  You can also continue to texture things individually, just as you always have.
