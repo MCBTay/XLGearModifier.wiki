@@ -5,6 +5,17 @@ Home
     - [How to Texture the Skateshop](https://github.com/MCBTay/XLGearModifier/wiki/How-to-Texture-the-Skateshop)
     - [Alias - What Is It?](https://github.com/MCBTay/XLGearModifier/wiki/Alias---What-Is-It%3F)
     - [New XLGM Editor Tools](https://github.com/MCBTay/XLGearModifier/wiki/New-XLGM-Editor-Tools)
+        - [Menu Tools]()
+            - [Reserialize All Prefabs]()
+            - [Ensure Prefab Meshes Have Material Controllers]()
+            - [Ensure Prefab Meshes Have Gear Prefab Controllers]()
+            - [Find Missing or Invalid Material Controllers]()
+            - [Find Missing or Invalid Gear Prefab Controllers]()
+            - [About]()
+            - [Upgrade From 1.5]()
+                - [Upgrade Prefabs]()
+                - [Clear Progress Bar]()
+        - [Inspector Tools]()
 - [🐛 Fixes](https://github.com/MCBTay/XLGearModifier/wiki/Fixes)
 
 ## Content Creators Guides
