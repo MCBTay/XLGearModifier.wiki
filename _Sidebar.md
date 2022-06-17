@@ -9,7 +9,7 @@ Home
   - [Importing Your Clothing Mesh into Unity](https://github.com/MCBTay/XLGearModifier/wiki/Importing-Your-Clothing-Mesh-into-Unity)
   - [Importing Your Skater Mesh into Unity](https://github.com/MCBTay/XLGearModifier/wiki/Importing-Your-Skater-Mesh-into-Unity)
 
-## XLGM v1.5 Documentation Archive
+## XLGM v1.5 Doc Archive
 1. [Prerequisites](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#1-prerequisites)
 1. [[GUIDE] Making Basic Assets](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#2-guide-making-basic-assets)
 1. [Skeletal Meshes, Export Settings](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#3-skeletal-meshes-export-settings)
