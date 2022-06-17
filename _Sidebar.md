@@ -32,5 +32,5 @@ Home
 1. [[GUIDE] Making Basic Assets](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#2-guide-making-basic-assets)
 1. [Skeletal Meshes, Export Settings](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#3-skeletal-meshes-export-settings)
 1. [Workflows](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#4-workflows)
-1. [Custom Textures for Pro Gear](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#6-custom-textures-for-pro-gear)
-1. [Additional](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#7-additional)
+1. [Custom Textures for Pro Gear](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#5-custom-textures-for-pro-gear)
+1. [Additional](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#6-additional)
