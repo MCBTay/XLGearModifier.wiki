@@ -1,1 +1,11 @@
-Skateshop texturing guide
+A common mod in various versions of the game is to customize the textures being used on the "Skateshop".  The "Skateshop" is the room the skaters are in during gear selection.  Previously you had to modify the asset bundle where those assets were contained and load that back into your game, but SkaterXL's conversion to Addressables is making that more and more difficult.
+
+Now in XLGearModifier, there is support to allow you to customize these textures easily through the Gear folder.  The mod is looking for:
+- `SkateShop.png`
+- `SkateShop.normal.png`
+- `SkateShop.maskpbr.png`
+
+If any of these textures are found, they will be applied to the skateshop the next time you enter gear selection.
+
+### 🗒️ Notes
+- Currently, only PNG is supported.  If there is enough demand for other file types (jpg/jpeg for example), we can look into adding support for those.
