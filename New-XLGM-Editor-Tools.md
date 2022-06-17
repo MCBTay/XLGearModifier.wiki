@@ -1,6 +1,8 @@
-Various editor tools have been written over the last few months that we found helpful/useful and wanted to include them as a part of the mod.  If you've properly installed the XLGearModifier SDK and your Unity project is buildable, then you should see a new XLGM entry in your menu bar.
+Various editor tools have been written over the last few months that we found helpful/useful and wanted to include them as a part of the mod.
 
 ## Menu Tools
+If you've properly installed the XLGearModifier SDK and your Unity project is buildable, then you should see a new XLGM entry in your menu bar.  Here are some brief descriptions of each of them.
+
 ### Reserialize All Prefabs
 Searches for all of the prefabs in your project and attempts to save them.  This will force all of your serialized data (the data contained in your `.prefab` file) to get updated.
 
@@ -21,7 +23,7 @@ Displays a small dialog showing the version of the XLGearModifier SDK that's bei
 
 ### Upgrade From 1.5
 #### Upgrade Prefabs
-This upgrades yo shit.
+This is intended to be run as a part of upgrade an existing XLGearModifier 1.5 project to this new version.  It tries to identify any prefabs with missing MonoBehaviours.  This should be all of your XLGM prefabs -- if you followed directions and deleted your XLGearModifier.Unity.dll file prior to installing the XLGearModifier SDK, every reference to XLGMClothingGearMetadata will be broken.  For each prefab with missing scripts it finds, it attempts to manually update those MonoBehaviour references and restore as much of the serialized data as we can.  It then saves the prefab, which will also cause it to be reimported.
 
 #### Upgrade From 1.5/Clear Progress Bar
 There are cases where running the Upgrade Prefabs script above will "freeze" or get hung on particular assets.  When that happens, the progress bar will stay open, and because it's a dialog, you can't interact with other parts of the editor.  Use this script to clear the progress bar.
