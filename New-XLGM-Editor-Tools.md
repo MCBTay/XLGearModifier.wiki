@@ -19,8 +19,9 @@ Searches for all of the prefabs in your project with an XLGMClothingGearMetadata
 ### About
 Displays a small dialog showing the version of the XLGearModifier SDK that's being used as well as the version of SkaterXL that SDK is intended for.
 
-### Upgrade From 1.5/Upgrade Prefabs
+### Upgrade From 1.5
+#### Upgrade Prefabs
 This upgrades yo shit.
 
-### Upgrade From 1.5/Clear Progress Bar
+#### Upgrade From 1.5/Clear Progress Bar
 There are cases where running the Upgrade Prefabs script above will "freeze" or get hung on particular assets.  When that happens, the progress bar will stay open, and because it's a dialog, you can't interact with other parts of the editor.  Use this script to clear the progress bar.
