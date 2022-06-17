@@ -7,6 +7,14 @@ We will not be held responsible for breaking your assets and we will probably no
 ***
 
 ## What Is It?
+The XLGearModifier SDK are the tools necessary to add XLGearModifier scripts to your assets.  In previous versions of XLGearModifier, you simply had a single DLL file to drop into your Unity project, called `XLGearModifier.Unity.dll`.  However, in the new version of XLGearModifier, there are a few more files to manage.  Because of this, we thought it'd be easier on everyone involved to wrap it up in a `.unitypackage` so that installs and future upgrades are easier than ever.
+
+The XLGearModifier SDK contains 5 files:
+- `XLGearModifier.Unity.dll` - This is very similar to the DLL from older version.  Contains our metadata scripts as well as some of our user interface scripts.  This is used by the mod at runtime.
+- `XLGearModifier.Unity.Editor.dll` - This is a new assembly that contains all of XLGearModifier's editor tools.  This is only used in the editor and not shipped as a part of the mod.  All of the functionality here is exclusive to the Unity Editor.
+- `Dependencies/AwaitExtensions.dll` - `SkaterXL.Core.dll` depends on this assembly, so it is included for compatibility reasons. Not shipped as a part of the mod, is exclusive to the editor.  This assembly already exists in the game's code.
+- `Dependencies/SkaterXL.Core.dll` - `SkaterXL.Gear.dll` depends on this assembly, so it is included for compatibility reasons. Not shipped as a part of the mod, is exclusive to the editor.  This assembly already exists in the game's code.
+- `Dependencies/SkaterXL.Gear.dll` - An assembly containing several of the classes we're leveraging in this new version of XLGearModifier.. Not shipped as a part of the mod, is exclusive to the editor.  This assembly already exists in the game's code.
 
 ## Installation Instructions
 1. Open your (High Definition Resolution Pipeline) Unity project
