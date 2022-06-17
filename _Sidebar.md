@@ -12,7 +12,7 @@
 ## 🛠️ Content Creators Guides
 - [Installing the XLGearModifier SDK](https://github.com/MCBTay/XLGearModifier/wiki/Installing-the-XLGearModifier-SDK)
   - [What Is It?]()
-  - [Installation Instructions]()
+  - [Installation Instructions](https://github.com/MCBTay/XLGearModifier/wiki/Installing-the-XLGearModifier-SDK#installation-instructions)
 - Preparing Your Mesh in Blender
   - [Preparing Your Clothing Mesh in Blender](https://github.com/MCBTay/XLGearModifier/wiki/Preparing-Your-Clothing-Mesh-in-Blender)
   - [Preparing Your Skater Mesh in Blender](https://github.com/MCBTay/XLGearModifier/wiki/Preparing-Your-Skater-Mesh-in-Blender)
