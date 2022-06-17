@@ -11,14 +11,14 @@ Home
 
 ## XLGM v1.5 Doc Archive
 1. [Prerequisites](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#1-prerequisites)
-    - Installing Asset Bundle Browser
-    - XLGearModifier.Unity.dll
-        - XLGM Clothing Gear Metadata
-        - XLGM Board Gear Metadata
-        - XLGM Skater Metadata
-        - XLGM Alpha Mask Texture Info
-        - XLGM Gear Alpha Mask Config
-        - XLGM Texture Set
+    - [Installing Asset Bundle Browser](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#installing-asset-bundle-browser)
+    - [XLGearModifier.Unity.dll](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#xlgearmodifierunitydll)
+        - [XLGM Clothing Gear Metadata](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#xlgm-clothing-gear-metadata)
+        - [XLGM Board Gear Metadata](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#xlgm-board-gear-metadata-not-currently-being-worked-on-ymmv)
+        - [XLGM Skater Metadata](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#xlgm-skater-metadata)
+        - [XLGM Alpha Mask Texture Info](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#xlgm-alpha-mask-texture-info)
+        - [XLGM Gear Alpha Mask Config](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#xlgm-gear-alpha-mask-config)
+        - [XLGM Texture Set](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#xlgm-texture-set)
 1. [[GUIDE] Making Basic Assets](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#2-guide-making-basic-assets)
     1. [Blender](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#part-1-blender)
     1. [XLGM Script Setup](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-V1.5-Documentation-Archive#part-2-xlgm-script-setup)
