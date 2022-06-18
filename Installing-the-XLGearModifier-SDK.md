@@ -18,7 +18,7 @@ The XLGearModifier SDK contains 5 files:
 
 ## Installation Instructions
 1. Open your (High Definition Resolution Pipeline) Unity project
-1. 🛠️ **If you're upgrade your existing XLGM 1.5 project:** 🛠️ 
+1. 🛠️ If you're upgrading your existing XLGM 1.5 project, do this additional step.  If not, skip to step 3. 🛠️ 
     1. Locate your existing version of `XLGearModifier.Unity.dll` in your project and delete it.  This will cause all of your assets to reimport.  Let your project finish the reimport before continuing.
 1. Install `XLGearModifier_SDK.unitypackage`. 
     1. There are two ways you can install it:
@@ -38,7 +38,7 @@ The XLGearModifier SDK contains 5 files:
     1. Click Import.  This will install the SDK into `Assets/XLGM_SDK` by default.              
     ![Screenshot_17](https://user-images.githubusercontent.com/13354972/172197069-d0a532fb-a3df-431a-99b7-be68fd3d6704.png)
 
-1. 🛠️ **If you're upgrade your existing XLGM 1.5 project:** 🛠️ 
+1. 🛠️ If you're upgrading your existing XLGM 1.5 project, do this additional step.  If not, you're finished! 🛠️ 
     1. At this point, all of your prefabs will be broken, missing references to the `XLGMClothingGearMetadata` script.  If the SDK installed correctly, and your project is buildable, you should see an entry in the menu bar for XLGM.
     ![image](https://user-images.githubusercontent.com/1085747/174190634-44703029-dc27-4126-8a06-d16c7fb50420.png)
     1. Run `XLGM/Upgrade From 1.5/Upgrade Prefabs`.  This script will attempt to walk through all of your prefabs and convert them to XLGearModifier 2.0 compatible.  Most of your data will be retained, but it's still a good idea to go over your prefabs after this and ensure things are as you expect.
