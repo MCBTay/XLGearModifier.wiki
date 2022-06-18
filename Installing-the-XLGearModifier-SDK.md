@@ -41,7 +41,7 @@ The XLGearModifier SDK contains 5 files:
 1. 🛠️ If you're upgrading your existing XLGM 1.5 project, do this additional step.  If not, you're finished! 🛠️ 
     1. At this point, all of your prefabs will be broken, missing references to the `XLGMClothingGearMetadata` script.  If the SDK installed correctly, and your project is buildable, you should see an entry in the menu bar for XLGM.
     ![image](https://user-images.githubusercontent.com/1085747/174190634-44703029-dc27-4126-8a06-d16c7fb50420.png)
-    1. Run `XLGM/Upgrade From 1.5/Upgrade Prefabs`.  This script will attempt to walk through all of your prefabs and convert them to XLGearModifier 2.0 compatible.  Most of your data will be retained, but it's still a good idea to go over your prefabs after this and ensure things are as you expect.
+    1. Run `XLGM -> Upgrade From 1.5 -> Upgrade Prefabs`.  This script will attempt to walk through all of your prefabs and convert them to XLGearModifier 2.0 compatible.  Most of your data will be retained, but it's still a good idea to go over your prefabs after this and ensure things are as you expect.
     ![image](https://user-images.githubusercontent.com/1085747/174190683-40e0476e-5c8a-4537-af10-5605480ea7c6.png)
 
 
