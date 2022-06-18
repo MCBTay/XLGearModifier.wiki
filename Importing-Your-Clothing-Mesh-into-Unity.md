@@ -64,5 +64,5 @@
    ![Screenshot_33](https://user-images.githubusercontent.com/13354972/172207330-2b34b23b-866e-41e4-b2b9-10792c5e3f41.png)
 
 ## 🗒️ **Notes** 🗒️ 
-1. Make sure your Display name does not have any special characters ( such as `+`, `-`, or `_` b `(`, `)`, and `&` seem to work fine)
+1. Make sure your Display name does not have any special characters ( such as `+`, `-`, or `_`; <br> `(`, `)`, and `&` seem to work fine)
 1. Make sure your prefix name does not have **ANY** special characters
