@@ -23,12 +23,14 @@ Everything is sorted into collection "folders".
 ## Modify, Scale, and Position Your Clothing Mesh
 ![image](https://cdn.discordapp.com/attachments/801933735309606953/801943233566474240/Screenshot_22.png)
 1. After making your modifications, apply "Transformations" by doing CTRL + A -> Apply All Transformations. This will set your objects origin point to (0,0,0), the scale to (1,1,1), and rotation to (0,0,0). This will make for a clean import into Unity later.
-< insert picture here >
+
+<< insert picture here >>
+
 1. Assign an `Armature` modifier and assign the `Armature1` skeleton to the mesh.
 ![image](https://cdn.discordapp.com/attachments/801933735309606953/801944767779962940/Screenshot_25.png)
 ![image](https://cdn.discordapp.com/attachments/801933735309606953/801945206945480754/Screenshot_26.png)
 1. Select your mesh and add the proper "Vertex Groups", based on what part of the skeleton should move your clothing (the head, the chest, the arm, the leg, etc...)
-   - 🗒️ **_NOTE:** Make sure the vertex groups have the exact same spelling/capitalization as the skeleton bones you are using._
+   - 🗒️ **NOTE:** _Make sure the vertex groups have the exact same spelling/capitalization as the skeleton bones you are using._
    - Select your mesh and click `Mode > Weight Painting` in the top left corner
    - Select the Vertex Group from the list and assign weights.
        - Blue = 0% weighting, Red = 100% weighting
@@ -39,6 +41,13 @@ Everything is sorted into collection "folders".
 ![image](https://cdn.discordapp.com/attachments/801933735309606953/801948945520656404/Screenshot_27.png)
 1. Click `File > Export > FBX`
 ![image](https://cdn.discordapp.com/attachments/801933735309606953/801933848622530570/Screenshot_6.png)
-1. Set your export settings to what you see in this image:
+1. Set your export settings to what you see in this:
+
+(Blender 2.x)
 ![image](https://cdn.discordapp.com/attachments/801933735309606953/801948948473708564/Screenshot_28.png)
+
+(Blender 3.x)
+
+<<Image>>
+
 1. You are done with Blender!
