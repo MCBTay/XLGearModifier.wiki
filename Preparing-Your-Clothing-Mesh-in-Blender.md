@@ -24,7 +24,7 @@ Everything is sorted into collection "folders".
 ![image](https://cdn.discordapp.com/attachments/801933735309606953/801943233566474240/Screenshot_22.png)
 1. After making your modifications, apply "Transformations" by doing CTRL + A -> Apply All Transformations. This will set your objects origin point to (0,0,0), the scale to (1,1,1), and rotation to (0,0,0). This will make for a clean import into Unity later.
 
-<< insert picture here >>
+⚠️ insert picture here ⚠️
 
 1. Assign an `Armature` modifier and assign the `Armature1` skeleton to the mesh.
 ![image](https://cdn.discordapp.com/attachments/801933735309606953/801944767779962940/Screenshot_25.png)
@@ -48,6 +48,6 @@ Everything is sorted into collection "folders".
 
 (Blender 3.x)
 
-<<Image>>
+⚠️ Insert Image Here ⚠️
 
 1. You are done with Blender!
