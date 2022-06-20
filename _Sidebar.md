@@ -8,6 +8,7 @@
         - [Menu Tools](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-Editor-Tools#menu-tools)
         - [Inspector Tools](https://github.com/MCBTay/XLGearModifier/wiki/XLGM-Editor-Tools#inspector-tools)
 - [🐛 Fixes](https://github.com/MCBTay/XLGearModifier/wiki/Fixes)
+- [Removed Functionality](https://github.com/MCBTay/XLGearModifier/wiki/Removed-Functionality)
 - [⚠️ XLGM v1.5 AssetBundles Info](https://github.com/MCBTay/XLGearModifier/wiki/%E2%9A%A0%EF%B8%8F-XLGM-v1.5-AssetBundles-%E2%9A%A0%EF%B8%8F#xlgm-v15-assets)
 - [Multiplayer Information](https://github.com/MCBTay/XLGearModifier/wiki/Multiplayer-Information)
 
