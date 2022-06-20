@@ -23,7 +23,7 @@ A:
 **Q: How do textures work across clients?**
 
 A:
-- If Player A and Player B have the exact same textures (by name), then they will be matched and shown in-game, regardless of file path (AKA: organizing folders within `Gear` folder).
+- If Player A and Player B have the exact same textures (by name), then they will be matched and shown in-game, regardless of file path (AKA: organizing folders within your `My Documents\SkaterXL\Gear` folder).
 - If Player A and Player B have the same mesh, but Player A has a different texture that Player B does not have, Player B will see the "first in the list" texture on the mesh that Player A is wearing.
 
 ***
