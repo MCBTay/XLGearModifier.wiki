@@ -1,2 +1,3 @@
 - Removed the `Male Gear`, `Female Gear`, and `Pro Gear` tabs.  These were seen as redundant and unnecessary.  The use case for applying male gear on the female character or vice versa is particularly small since the rigs are different.  Similar argument for the pro gear, it all clips with the default skaters pretty badly and Redgouf has graciously adjusted all of those meshes to not clip anyway.
 - XLGMBoardGearMeta data was removed.  It had not been developed against and definitely wasn't working.  We opted to remove it instead of delivering something and giving people hope that it'd actually work.
+- `TextureInfo` and `TextureSet` have been removed. 
