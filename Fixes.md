@@ -6,7 +6,6 @@ Here is a short list of notable "fixes" we've made over time.
 1. ALL Gear will now load properly when launching the game
 1. "What's Equipped?" Menu now actually works as intended
 1. Gear is correctly sorted alphabetically A-Z
-1. Adding Gear assets with the game open will now properly show those new assets
 1. Adding Gear asset Textures with the game open will now properly show those new asset Textures
 
 ***
