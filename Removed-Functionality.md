@@ -1,4 +1,4 @@
 - Removed the `Male Gear`, `Female Gear`, and `Pro Gear` tabs.  These were seen as redundant and unnecessary.  The use case for applying male gear on the female character or vice versa is particularly small since the rigs are different.  Similar argument for the pro gear, it all clips with the default skaters pretty badly and Redgouf has graciously adjusted all of those meshes to not clip anyway.
 - XLGMBoardGearMeta data was removed.  It had not been developed against and definitely wasn't working.  We opted to remove it instead of delivering something and giving people hope that it'd actually work.
 - `XLGM Texture Info` and `XLGM Texture Set` have been removed. One single texture (base, normal, maskpbr) can now be baked into the material on the prefab.
-- `XLGM Alpha Mask Texture Set Info` and ``XLGM Gear Alpha Mask Config`. Alpha Mask location/threshold values are now part of the "Clothing Gear" Script by default.
+- `XLGM Alpha Mask Texture Set Info` and `XLGM Gear Alpha Mask Config`. Alpha Mask location/threshold values are now part of the "Clothing Gear" Script by default.
