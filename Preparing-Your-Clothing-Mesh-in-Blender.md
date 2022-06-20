@@ -18,9 +18,9 @@ Everything is sorted into collection "folders".
 - Turn "hide item" on/off with the 'eyeball' icon, to see or hide these demo items.
 - Turn on the "`Male Assets > Game Body > Body`" mesh, if you want to make clothing for the male.
 - Turn on the "`Female Assets > F Game Body > FemaleGeneric`" mesh, if you want to make clothing for the female.
-- In this guide, we will make an item for the male skater.
 
 ## Modify, Scale, and Position Your Clothing Mesh
+In this guide, we will make a simple item for the male skater.
 1. Setup your mesh to how you want it to sit on the rig.
 
     ![image](https://cdn.discordapp.com/attachments/801933735309606953/801943233566474240/Screenshot_22.png)
