@@ -22,3 +22,6 @@ Well hopefully you still kept your unity projects around from when you originall
 * Press `Add Component` in the Inspector, and add a `Gear Prefab Controller`.  You should see the `Gear Prefab Controller` component added with a single button labeled `Prepare Prefab`.  Click this button, and you should see the `Bone Names` list and `Root Bone Name` fields populated.
 
 That's it!
+
+
+# Can this page be deleted?
