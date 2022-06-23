@@ -43,17 +43,21 @@ In this guide, we will make a simple item for the male skater.
        - Gradient color in-between will move the mesh slightly
     - ✏️ **TIP:** Study the weights and vertex groups from the demo assets included in the project!
 
+    ![image](https://cdn.discordapp.com/attachments/801933735309606953/801933854809260032/Screenshot_10.png)
+
 ## Export
 
-    ![image](https://cdn.discordapp.com/attachments/801933735309606953/801933854809260032/Screenshot_10.png)
-1. Click your mesh and `Shift + Click` the skeleton.
+1. Click your mesh and `Shift + Click` the skeleton.  
 
     ![image](https://cdn.discordapp.com/attachments/801933735309606953/801948945520656404/Screenshot_27.png)
+
 1. Click `File > Export > FBX`
 
     ![image](https://cdn.discordapp.com/attachments/801933735309606953/801933848622530570/Screenshot_6.png)
+
 1. Set your export settings to what you see in this: <br>
 (Blender 2.9x) <br>
+
     ![Screenshot_2](https://user-images.githubusercontent.com/13354972/174639782-ef3853f9-619a-4822-9988-c08dcd7d1fea.png)
 
 1. You are done with Blender!
