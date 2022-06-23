@@ -9,17 +9,17 @@ Everything is sorted into collection "folders".
 
 ## Setup
 1. Open the `Skater Rigged for XLGM 2022.blend` project in Blender
-1. At this point, you'll see many collections.  Inside each collection, you will find a selection of 'demo' assets to study and reference when making your own! `Armature1` is the skeleton. This skeleton is used for both the male and female.  The collections are as follows:
-    - Collection > Male Assets > `Hats`, `Hair`, `Tops`, `Bottoms`, `Feet`, `Misc`, `Game Body`
-    - Collection > Female Assets > `F Hats`, `F Hair`, `F Tops`, `F Bottoms`, `F Feet`, `F Misc`, `F Game Body`
-    - Skeleton - `Armature1`
+1. At this point, you'll see many collections.  Inside each collection, you will find a selection of 'demo' assets to study and reference when making your own! `Armature2022` is the skeleton. This skeleton is used for both the male and female.  The collections are as follows:
+    - Collection > Male Assets > `Hats`, `Hair`, `Tops`, `Bottoms`, `Feet`, `Misc`, `MaleGeneric2022`
+    - Collection > Female Assets > `F Hats`, `F Hair`, `F Tops`, `F Bottoms`, `F Feet`, `F Misc`, `FemaleGeneric`
+    - Skeleton - `Armature2022`
 
     ![image](https://cdn.discordapp.com/attachments/801933735309606953/801933845234581524/Screenshot_4.png)
 
 ### 🗒️ Notes
 - Turn "hide item" on/off with the 'eyeball' icon, to see or hide these demo items.
-- Turn on the "`Male Assets > Game Body > Body`" mesh, if you want to make clothing for the male.
-- Turn on the "`Female Assets > F Game Body > FemaleGeneric`" mesh, if you want to make clothing for the female.
+- Turn on the `Male Assets > Game Body > MaleGeneric2022` mesh, if you want to make clothing for the male.
+- Turn on the `Female Assets > F Game Body > FemaleGeneric` mesh, if you want to make clothing for the female.
 
 ## Modify, Scale, and Position Your Clothing Mesh
 In this guide, we will make a simple item for the male skater.
@@ -30,10 +30,11 @@ In this guide, we will make a simple item for the male skater.
 
     ![Screenshot_3](https://user-images.githubusercontent.com/13354972/174638455-f0a83254-59fa-4b2f-b5f7-8477b51326a7.png)
 
-1. Assign an `Armature` modifier and assign the `Armature1` skeleton to the mesh.
+1. Assign an `Armature` modifier and assign the `Armature2022` skeleton to the mesh.
 
     ![image](https://cdn.discordapp.com/attachments/801933735309606953/801944767779962940/Screenshot_25.png)
-    ![image](https://cdn.discordapp.com/attachments/801933735309606953/801945206945480754/Screenshot_26.png)
+    ![Screenshot_12](https://user-images.githubusercontent.com/13354972/175333572-4f4d5e1d-0f15-4748-b0d1-d38e64553f3d.png)
+
 1. Select your mesh and add the proper "Vertex Groups", based on what part of the skeleton should move your clothing (the head, the chest, the arm, the leg, etc...)
    - 🗒️ **NOTE:** _Make sure the vertex groups have the exact same spelling/capitalization as the skeleton bones you are using._
    - Select your mesh and click `Mode > Weight Painting` in the top left corner
