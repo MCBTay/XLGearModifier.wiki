@@ -1,7 +1,9 @@
 ## Project Files
-Male & Female Skeleton (with demo assets) - BLENDER FILE
-- [Mega.nz](https://mega.nz/file/WZVHCYZC#OGMBWIaze_3hnld7EXZxraSsUI11CZ0zuAvJCnM4OLw)
-- [Google Drive](https://drive.google.com/file/d/1mDxlsXx6_yYjOFiASA3NJCZ4TdjYnhXy/view?usp=sharing)
+New XLGM Rig (FBX) <br>
+https://drive.google.com/file/d/17fIEBy41Adxf9qlq-W03ZZMU99ow7LT6/view?usp=sharing
+
+New XLGM Rig (Blender Project) <br>
+https://drive.google.com/file/d/1ycBlkR7POxK89e0UZGvE_24zkApI6i_5/view?usp=sharing
 
 Everything is sorted into collection "folders".
 
@@ -39,6 +41,8 @@ In this guide, we will make a simple item for the male skater.
        - Blue = 0% weighting, Red = 100% weighting
        - Gradient color in-between will move the mesh slightly
     - ✏️ **TIP:** Study the weights and vertex groups from the demo assets included in the project!
+
+## Export
 
     ![image](https://cdn.discordapp.com/attachments/801933735309606953/801933854809260032/Screenshot_10.png)
 1. Click your mesh and `Shift + Click` the skeleton.
