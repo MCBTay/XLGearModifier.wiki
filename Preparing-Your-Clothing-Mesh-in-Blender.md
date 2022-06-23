@@ -8,7 +8,7 @@ https://drive.google.com/file/d/1ycBlkR7POxK89e0UZGvE_24zkApI6i_5/view?usp=shari
 Everything is sorted into collection "folders".
 
 ## Setup
-1. Open the `Skater Rigged for XLGM.blend` project in Blender
+1. Open the `Skater Rigged for XLGM 2022.blend` project in Blender
 1. At this point, you'll see many collections.  Inside each collection, you will find a selection of 'demo' assets to study and reference when making your own! `Armature1` is the skeleton. This skeleton is used for both the male and female.  The collections are as follows:
     - Collection > Male Assets > `Hats`, `Hair`, `Tops`, `Bottoms`, `Feet`, `Misc`, `Game Body`
     - Collection > Female Assets > `F Hats`, `F Hair`, `F Tops`, `F Bottoms`, `F Feet`, `F Misc`, `F Game Body`
