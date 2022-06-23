@@ -20,7 +20,7 @@
   - [Installation Instructions](https://github.com/MCBTay/XLGearModifier/wiki/Installing-the-XLGearModifier-SDK#installation-instructions)
 - Preparing Your Mesh in Blender
   - [Preparing Your Clothing Mesh in Blender](https://github.com/MCBTay/XLGearModifier/wiki/Preparing-Your-Clothing-Mesh-in-Blender)
-  - [Preparing Your Skater Mesh in Blender](https://github.com/MCBTay/XLGearModifier/wiki/Preparing-Your-Skater-Mesh-in-Blender)
+  - [Preparing Your Skater\Character Mesh in Blender](https://github.com/MCBTay/XLGearModifier/wiki/Preparing-Your-Skater%5CCharacter-Mesh-in-Blender)
 - Importing Your Mesh into Unity
   - [Importing Your Clothing Mesh into Unity](https://github.com/MCBTay/XLGearModifier/wiki/Importing-Your-Clothing-Mesh-into-Unity)
   - [Importing Your Skater Mesh into Unity](https://github.com/MCBTay/XLGearModifier/wiki/Importing-Your-Skater-Mesh-into-Unity)
