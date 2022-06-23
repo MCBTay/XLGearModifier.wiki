@@ -13,7 +13,7 @@ Here is where Users and Creators can find helpful and useful resources in order 
 
 WORKS WITH THE LATEST SKATER XL PUBLIC RELEASE `(1.2.2.7)` AND LATEST ALPHA BRANCH `(1.2.5.5)`]
 
-**Welcome to the future of XLGM!!**
+**Welcome to the future of XLGearModifier!!**
 
 Over the last year and a half, we've taken a break to really evaluate what was important and what needed changing , all of which finally got this mod back on track. Thanks to a little help from Easy Day Studios, by releasing the latest version of SXL,  and countless hours from @mcbtay, we are finally able to bring you XLGM 2.0.
 
