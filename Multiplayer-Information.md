@@ -1,7 +1,6 @@
 
 
 # WIP
-Dev note: Let's keep a record of our Multiplayer findings here.
 
 ***
 
