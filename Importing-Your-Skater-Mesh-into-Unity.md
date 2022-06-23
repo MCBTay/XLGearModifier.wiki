@@ -46,3 +46,7 @@
 1. Make sure your prefix name does not have any special characters
 1. Make sure your MaterialID's are set properly
    1. MaterialID's cannot have any spaces or special characters
+
+    ![Screenshot_28](https://user-images.githubusercontent.com/13354972/175362071-395280e2-1ce8-49d2-ab11-2da6072b0e9c.png)
+
+    ![Screenshot_29](https://user-images.githubusercontent.com/13354972/175362057-8c606caa-0771-4a5e-b83b-6df0ce65532e.png)
