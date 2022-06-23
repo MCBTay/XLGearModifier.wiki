@@ -17,7 +17,7 @@ Dev note: Let's keep a record of our Multiplayer findings here.
 
 - Example:
 - Player A: has the assetbundle `My Cool Hoodie by Redgouf` which includes a mesh that has a prefix called `MyCoolHoodie_`
-- Player B: has the assetbundle `The Awesome Hoodie of Greatness by Redgouf` which includes a mesh that has a prefix called `MyCoolHoodie_`
+- Player B: has the assetbundle `mycoolhoodiebundle` which includes a mesh that has a prefix called `MyCoolHoodie_`
 
 A:
 - <<<< Answer >>>>
