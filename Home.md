@@ -4,6 +4,9 @@ Welcome to the XLGearModifier wiki!
 
 Here is where Users and Creators can find helpful and useful resources in order to create new content for the mod.
 
+**View Documentation**
+**------------------------------------------------->**
+
 ***
 
 # XLGM 2.0
@@ -26,9 +29,6 @@ Known Issues:
 * XLMenuMod compatibility - For now, the mod is compatible with XLMenuMod, but on the "Custom Meshes" tab, you won't see your folders or anything quite yet.  Still actively working on this.
 
 * Clothing Gear MetaData Script - Sometimes the Alpha threshold selection or value will no longer save your changes. The only way to fix this is to delete the entire script and add it again.
-
-**View Documentation**
-**------------------------------------------------->**
 
 ![XLGM Banner Clean Re-Brand1](https://user-images.githubusercontent.com/13354972/174188767-7b08e3d0-ec02-48f2-a4aa-bc4f5babd744.png)
 
