@@ -52,7 +52,7 @@ Everything is sorted into collection "folders".
 
 1. Switch back to `Object Mode`. Select the Skeleton and `Apply > All Transformations` to reset the scale to `(1,1,1)` and the rotation and position to `(0,0,0)`.
 
-1. Select the CHARACTER first, then `Shift + Click` the skeleton. Right click and go to `Parent > Armature Deform > With Automatic Weights`.
+1. Select the ⚠**CHARACTER**⚠ first , then `Shift + Click` the skeleton. Right click and go to `Parent > Armature Deform > With Automatic Weights`.
 
     ![Screenshot_14](https://user-images.githubusercontent.com/13354972/175344472-5e075600-2bf5-4826-b95d-f42a0d976826.png)
 
@@ -77,45 +77,45 @@ Everything is sorted into collection "folders".
     
 ## Rigging the new Character to the Skater armature
 
-1. 
+1. `Unhide` the `Armature2022` skeleton.
 
-1. 
+1. Select the ⚠**CHARACTER**⚠ first , then `Shift + Click` the skeleton. Right click and go to `Parent > Armature Deform > With Automatic Weights`.
 
+1. You should now have the Skater XL skeleton vertex groups in the `Object Data` tab on the New Character.
 
+    ![Screenshot_19](https://user-images.githubusercontent.com/13354972/175348886-8a7b8179-0f39-4223-a839-524001175cfb.png)
 
+1. Select the Character and go to `Weight Paint Mode`
 
+    ![Screenshot_22](https://user-images.githubusercontent.com/13354972/175349254-0a05a29f-4088-436b-b93c-2970de5e1e71.png)
 
+1. Click `Weights > Smooth`
+    1. On the very bottom of the screen, you should see a new pop-up for `Smooth Vertex Weights`. Change `Active Group` to be `All Groups`. Change `Iterations = 1` to `Iterations = 2` (or whatever you think works best)
 
+    ![Screenshot_20](https://user-images.githubusercontent.com/13354972/175349513-0db69a02-299f-4f66-8aa6-f2b58ccf8b23.png)
+    ![Screenshot_21](https://user-images.githubusercontent.com/13354972/175349554-05b539f1-96bf-415a-99f5-0d2e383be78f.png)
 
+1. You can spot check the way the character moves by putting the `Armature2022` into `Pose Mode` and adjusting the bones to see how the character moves.
+1. Feel free to adjust any weights within the Vertex Groups, to make sure that only the proper body parts are moving when certain bones are being moved.
 
+![Screenshot_25](https://user-images.githubusercontent.com/13354972/175350619-7b155a93-b9ca-458f-98e3-83d9a0521f77.png)
 
-
-
-
-1. Assign an `Armature` modifier and assign the `Armature2022` skeleton to the mesh.
-
-    ![image](https://cdn.discordapp.com/attachments/801933735309606953/801944767779962940/Screenshot_25.png)
-    ![Screenshot_12](https://user-images.githubusercontent.com/13354972/175333572-4f4d5e1d-0f15-4748-b0d1-d38e64553f3d.png)
-
-1. Select your mesh and add the proper "Vertex Groups", based on what part of the skeleton should move your clothing (the head, the chest, the arm, the leg, etc...)
-   - 🗒️ **NOTE:** _Make sure the vertex groups have the exact same spelling/capitalization as the skeleton bones you are using._
-   - Select your mesh and click `Mode > Weight Painting` in the top left corner
-   - Select the Vertex Group from the list and assign weights.
-       - Blue = 0% weighting, Red = 100% weighting
-       - Gradient color in-between will move the mesh slightly
-    - ✏️ **TIP:** Study the weights and vertex groups from the demo assets included in the project!
+1. At this point, the model is rigged and ready for export!
 
 ## Export
 
-    ![image](https://cdn.discordapp.com/attachments/801933735309606953/801933854809260032/Screenshot_10.png)
-1. Click your mesh and `Shift + Click` the skeleton.
+1. Always ensure that your Rig is in `Rest Pose` before exporting.
 
-    ![image](https://cdn.discordapp.com/attachments/801933735309606953/801948945520656404/Screenshot_27.png)
-1. Click `File > Export > FBX`
+    ![Screenshot_26](https://user-images.githubusercontent.com/13354972/175350757-92aaca84-842b-4bbe-ac42-13264ff77fa1.png)
 
-    ![image](https://cdn.discordapp.com/attachments/801933735309606953/801933848622530570/Screenshot_6.png)
-1. Set your export settings to what you see in this: <br>
-(Blender 2.9x) <br>
-    ![Screenshot_2](https://user-images.githubusercontent.com/13354972/174639782-ef3853f9-619a-4822-9988-c08dcd7d1fea.png)
+1. In `Object Mode`, select the New Character and the `Armature2022` skeleton.
+1. Go to `File > Export > FBX`
 
-1. You are done with Blender!
+    ![Screenshot_27](https://user-images.githubusercontent.com/13354972/175351510-bfa7c969-4e55-47a4-acef-9b429dff5d8d.png)
+
+1. Select your "SXL XLGM" preset if you have one
+    1. Otherwise, follow this setup...<br>
+    ![](https://user-images.githubusercontent.com/13354972/174639782-ef3853f9-619a-4822-9988-c08dcd7d1fea.png)
+
+1. Name and save the file to your specified folder.
+1. Congratulations! You are done with Blender!
