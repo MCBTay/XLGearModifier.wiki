@@ -27,7 +27,7 @@ A:
 - Player B: has the assetbundle `mycoolhoodiebundle` which includes a mesh that has a prefix called `MyCoolHoodie_`
 
 A:
-- <<<< Answer >>>>
+- Assets are based on Prefix name, so the assetbundle name can be whatever you want.
 
 
 ***
