@@ -8,6 +8,7 @@
     - Shows Alias when applicable
     - Expands as more gear items get added
     - Scrolls once you exceed vertical viewport.
+        - To use: From any menu, move your stick to the LEFT to access the scroll-bar. To go back to the Gear Menu, move your stick to the RIGHT.
 1. Male/Female flag for clothing
 1. When unequipping an item, the preview is removed.
 1. Layerables have been reworked to hopefully be a bit more flexible and predictable.
