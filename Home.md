@@ -11,7 +11,7 @@ Here is where Users and Creators can find helpful and useful resources in order 
 
 # XLGM 2.0
 
-WORKS WITH THE LATEST SKATER XL PUBLIC RELEASE `(1.2.2.7)` AND LATEST ALPHA BRANCH `(1.2.5.5)`]
+WORKS WITH THE LATEST SKATER XL PUBLIC RELEASE `(1.2.2.8)`
 
 **Welcome to the future of XLGearModifier!!**
 
