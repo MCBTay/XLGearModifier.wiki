@@ -33,7 +33,7 @@ Known Issues:
 Limitations:
 * Custom Skater Alpha Masking - Let's say you have a custom skater with the normal Male Skater body and a custom head. When trying to equip clothing, as it stands, the clothing "alpha masking" will not affect the Custom Skater's body. This _should_ be possible, but currently it does not work from our testing.
 
-*Alpha Clipping Clothing - For example, the "adjustable height" socks or "hiding" an undershirt. These are not possible with the Shader we are using for clothing. We are working on a way to return this feature in the future. This does not apply to Hair or Facial Hair, as those will always allow for Alpha Clipping.
+* Alpha Clipping Clothing - For example, the "adjustable height" socks or "hiding" an undershirt. These are not possible with the Shader we are using for clothing. We are working on a way to return this feature in the future. This does not apply to Hair or Facial Hair, as those will always allow for Alpha Clipping.
 
 ![XLGM Banner Clean Re-Brand1](https://user-images.githubusercontent.com/13354972/174188767-7b08e3d0-ec02-48f2-a4aa-bc4f5babd744.png)
 
