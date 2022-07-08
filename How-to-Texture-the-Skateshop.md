@@ -11,3 +11,10 @@ If any of these textures are found, they will be applied to the skateshop the ne
 
 ### 🗒️ Notes
 - Currently, only PNG is supported.  If there is enough demand for other file types (jpg/jpeg for example), we can look into adding support for those.
+
+
+**Template:**
+![SS_M_SkateShop_01_CC](https://user-images.githubusercontent.com/13354972/178033615-79d7e1c0-b456-4092-8c3f-b8b92708cf13.png)
+
+Non-shiny MASKPBR:
+![Empty_Maskpbr_Map](https://user-images.githubusercontent.com/13354972/178033704-65701aad-b563-4241-92dc-137df38f4a92.png)
