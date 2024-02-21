@@ -9,7 +9,7 @@ You'll need the following tools/software in order to create assets to be used in
 * **Blender** - https://www.blender.org/
 * **Unity** - SkaterXL runs on `2019.3.15`, but we've used `2019.4.8` with no issues (https://unity3d.com/unity/whats-new/2019.4.8).  You **cannot** use 2020 as the asset bundles generated will not be able to be read by the mod.
 * **Asset Bundle Browser** - This is a package in Unity.  Instructions to install it can be found [here](https://github.com/redgouf/XLGM/wiki/Installing-Asset-Bundle-Browser).
-* **XLGearModifier.Unity.dll** - This DLL contains the scripts you'll need to use in your Unity project in order for your assets to get recognized by the mod.  More details about this DLL and the scripts contained within can be found [here](https://github.com/redgouf/XLGM/wiki/XLGearModifier.Unity.dll).
+* **XLGearModifier.Unity.dll** - This DLL contains the scripts you'll need to use in your Unity project in order for your assets to get recognized by the mod.  More details about this DLL and the scripts contained within can be found [here (download the latest file named `XLGearModifier_SDK-x.x.x.unitypackage`](https://github.com/MCBTay/XLGearModifier/releases).
 
 ### Installing Asset Bundle Browser
 1. Copy the link to the latest version of "Asset Bundles Browser" - this is how we will make our mesh packages work with Skater XL. <br>
