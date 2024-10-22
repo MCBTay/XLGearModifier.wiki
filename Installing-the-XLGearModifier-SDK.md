@@ -26,7 +26,7 @@ The XLGearModifier SDK contains 5 files:
             1. Click `Assets -> Import Package -> Custom Package...`
             ![Screenshot_13](https://user-images.githubusercontent.com/13354972/172196842-e1954039-2a40-4d5f-b4b9-01fb41286045.png)
 
-            1. Find the file downloaded called `XLGearModifier_SDK.2.0.0.unitypackage`
+            1. Find the file downloaded called `XLGearModifier_SDK.2.0.0.unitypackage` -- this is found as part of the Github PROJECT RELEASE.
             ![Screenshot_14](https://user-images.githubusercontent.com/13354972/172196908-57a6a57d-0339-4512-aea9-186363e36f88.png)
         
         - By double clicking
